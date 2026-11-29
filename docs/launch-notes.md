@@ -8,7 +8,7 @@ Home, Services overview, Custom Homes, Renovations, Design/Build, Outdoor Living
 
 ## Open items (placeholders on the site until answered)
 
-1. **Office hours:** `[Office hours]` on Home, Our Story and Contact. Set `hours` in `src/_data/site.json`.
+1. ~~Office hours~~: done (Mon to Fri, 8:30 a.m. to 5 p.m., from Andre Nov 29).
 2. **Carol's last name:** `[LAST NAME]` on Home and Our Story. Set `team.carolLastName` in `src/_data/site.json`.
 3. **Ross's photo:** dashed `[Photo of Ross Savoie]` slot on Home and Our Story.
 4. **Featured home copy:** name or location plus two or three sentences (Home, Featured home section). To be written by the SWM Team.
