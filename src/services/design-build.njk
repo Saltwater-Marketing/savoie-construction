@@ -1,0 +1,43 @@
+---
+layout: base.njk
+permalink: /construction-services/design-build/
+title: "Design/Build Homes in Slidell, LA | Savoie Construction"
+description: "One builder from first sketch to finished home. Savoie Construction handles design and build for custom homes and renovations across the Northshore."
+crumbs: "Design/Build"
+hero:
+  src: src/images/portfolio/living/open-great-room-kitchen-island-toward.jpg
+  alt: "Open great room from the kitchen island toward a wall of transom windows and French doors overlooking a lake"
+  h1: "Design &amp; Build on the Northshore"
+  jump: { label: "See How It Works", href: "#how" }
+  pos: "--pos-y:50%;--pos-y-sm:50%"
+lede:
+  line: "One team from the first sketch to the final walkthrough"
+  sub: "Finding the land, settling the plan and building the house can mean three different people. With Savoie, it's one conversation that carries all the way to move in day."
+---
+{%- set liv = portfolio | inCat("living") | landscape -%}
+{%- set closing = { src: "approved-home/img/design.webp", alt: "Great room with a marble waterfall island, coffered ceiling and fireplace", h2: "Let's plan your home together", p: "Tell us what you're picturing, and where you'd like to build it." } -%}
+{%- set quote = { text: "Ross is very professional, genuine care about your wants and needs for your home, and very willing to work with you on saving costs but without jeopardizing workmanship.", who: "Paul Huner" } -%}
+{%- set row = { eyebrow: "Portfolio", h2: "Rooms we've designed and built", link: "/gallery/#living", linkLabel: "See every living space", photos: liv.slice(0, 5) } -%}
+{% include "page-hero.njk" %}
+
+<section class="section promise tight-top" id="how">
+  <div class="wrap split">
+    <div class="split-text">
+      <p class="eyebrow">How design and build works</p>
+      <h2>Your lot, your plan and your build, under one roof</h2>
+      <ul class="points">
+        <li><h3>Find the right lot</h3><p>Amanda Savoie, our realtor, helps you find land across the Northshore that suits the home you have in mind.</p></li>
+        <li><h3>Shape the plan</h3><p>Start from a home we've built or from your architect's drawings. If the plan doesn't fit the lot, we'll suggest the changes that make it work.</p></li>
+        <li><h3>Settle the price</h3><p>We agree on the plans, the selections and a clear price before work begins.</p></li>
+        <li><h3>Build it</h3><p>Ross manages construction from site work to the final finishes and keeps you updated along the way.</p></li>
+      </ul>
+    </div>
+    <div class="frame">{% img liv[5].src, liv[5].alt, { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
+  </div>
+</section>
+
+{% include "quote.njk" %}
+
+{% include "photo-row.njk" %}
+
+{% include "closing.njk" %}

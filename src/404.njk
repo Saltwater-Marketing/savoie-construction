@@ -1,0 +1,27 @@
+---
+layout: base.njk
+permalink: /404.html
+noindex: true
+eleventyExcludeFromCollections: true
+title: "Page Not Found | Savoie Construction"
+description: "This page has moved or no longer exists. Find custom homes, renovations, our portfolio and how to schedule a consultation with Savoie Construction."
+---
+<section class="center-page">
+  <div class="wrap">
+    <p class="eyebrow">Page not found</p>
+    <h1>This page has moved</h1>
+    <p>The address may have changed when we updated our website. Try a search, or pick up from one of these pages.</p>
+    <form class="search-404" action="https://www.google.com/search" method="get" role="search">
+      <input type="hidden" name="as_sitesearch" value="savoieconstruction.com">
+      <label class="hp" for="q404">Search this site</label>
+      <input id="q404" name="q" type="search" placeholder="Search Savoie Construction">
+      <button class="search-btn" type="submit">Search</button>
+    </form>
+    <ul class="links-404">
+      {%- for c in site.nav[0].children %}<li><a class="textlink" href="{{ c.href }}">{{ c.label }}</a></li>{% endfor %}
+      <li><a class="textlink" href="/gallery/">Portfolio</a></li>
+      <li><a class="textlink" href="/about-us/">Our Story</a></li>
+    </ul>
+    <a class="btn" href="{{ site.cta.href }}">{{ site.cta.label }}</a>
+  </div>
+</section>

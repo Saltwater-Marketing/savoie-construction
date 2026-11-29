@@ -1,0 +1,12 @@
+{%- macro star() -%}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>{%- endmacro -%}
+{%- macro stars(n=5) -%}{% for i in range(0, n) %}{{ star() }}{% endfor %}{%- endmacro -%}
+{%- macro phone(stroke="currentColor") -%}<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="{{ stroke }}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>{%- endmacro -%}
+{%- macro clock() -%}<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>{%- endmacro -%}
+{%- macro mail() -%}<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>{%- endmacro -%}
+{%- macro pin() -%}<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>{%- endmacro -%}
+{%- macro social(site) -%}
+<div class="social">
+  <a href="{{ site.social.facebook }}" target="_blank" rel="noopener" aria-label="Savoie Construction on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg></a>
+  <a href="{{ site.social.houzz }}" target="_blank" rel="noopener" aria-label="Savoie Construction on Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4.2v5.1L18 10.6V21h-4.8v-5.4h-2.4V21H6V3z"/></svg></a>
+</div>
+{%- endmacro -%}

@@ -1,0 +1,62 @@
+---
+layout: base.njk
+permalink: /gallery/
+title: "Our Work: Homes and Renovations | Savoie Construction"
+description: "Kitchens, baths, living spaces, exteriors and outdoor living from Savoie Construction custom homes and renovations on the Northshore and in New Orleans."
+pageScript: lightbox.js
+hero:
+  src: src/images/portfolio/baths/bath-navy-glazed-zellige-style-tile.jpg
+  alt: "Bath with navy glazed tile, a freestanding tub, brushed gold wall mount filler and a glass shower"
+  h1: "Our Work on the Northshore"
+  jump: { label: "See the Portfolio", href: "#portfolio" }
+  pos: "--pos-y:55%;--pos-y-sm:55%"
+cats:
+  - { key: exteriors, label: "Exteriors", link: "/construction-services/new-construction/", linkLabel: "Custom homes" }
+  - { key: kitchens, label: "Kitchens", link: "/construction-services/renovations-repairs/", linkLabel: "Renovations" }
+  - { key: baths, label: "Baths", link: "/construction-services/renovations-repairs/", linkLabel: "Renovations" }
+  - { key: living, label: "Living Spaces", link: "/construction-services/design-build/", linkLabel: "Design and build" }
+  - { key: outdoor, label: "Outdoor Living", link: "/construction-services/outdoor-spaces/", linkLabel: "Outdoor living" }
+---
+{% include "page-hero.njk" %}
+
+<section class="lede" id="portfolio">
+  <div class="wrap">
+    <p class="line">Finished homes and renovations from across the Northshore</p>
+    <p class="sub">Tap any photo to see it larger.</p>
+    <ul class="jumps">
+      {%- for c in cats %}
+      <li><a href="#{{ c.key }}">{{ c.label }} <span class="n">{{ (portfolio | inCat(c.key, false)).length }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+{%- for c in cats %}
+{%- set photos = portfolio | inCat(c.key, false) %}
+<section class="g-section" id="{{ c.key }}">
+  <div class="wrap">
+    <div class="g-head">
+      <h2>{{ c.label }}</h2>
+      <a class="textlink" href="{{ c.link }}">{{ c.linkLabel }}</a>
+    </div>
+    <div class="g-grid">
+      {%- for p in photos %}
+      <a href="{% imgUrl p.src, 1600 %}" data-lb="{{ c.key }}" data-cap="{{ p.alt }}"{% if p.h > p.w %} class="tall"{% endif %}>{% img p.src, p.alt, { widths: [400, 800], sizes: "(max-width: 900px) 50vw, 380px" } %}</a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endfor %}
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <div class="lb-inner">
+    <img src="data:," alt="" width="1600" height="1067">
+    <p class="lb-cap"></p>
+    <button class="lb-close" aria-label="Close photo">&times;</button>
+    <button class="lb-prev" aria-label="Previous photo">&lsaquo;</button>
+    <button class="lb-next" aria-label="Next photo">&rsaquo;</button>
+  </div>
+</dialog>
+
+{%- set closing = { src: "approved-home/img/closing_bath.webp", alt: "Primary bath with a freestanding tub, chandelier and stone accent wall" } %}
+{% include "closing.njk" %}

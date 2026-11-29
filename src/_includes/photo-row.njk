@@ -1,0 +1,16 @@
+<section class="section work" id="work">
+  <div class="wrap work-head">
+    <div>
+      <p class="eyebrow">{{ row.eyebrow }}</p>
+      <h2>{{ row.h2 }}</h2>
+    </div>
+    <a class="textlink" href="{{ row.link }}">{{ row.linkLabel }}</a>
+  </div>
+  <div class="wrap">
+    <div class="photo-row">
+      {%- for p in row.photos %}
+      <figure{% if loop.first %} class="wide"{% endif %}><a href="{{ row.link }}">{% img p.src, p.alt, { widths: [400, 800, 1200], sizes: ("(max-width: 900px) 100vw, 800px" if loop.first else "(max-width: 900px) 50vw, 400px") } %}</a></figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

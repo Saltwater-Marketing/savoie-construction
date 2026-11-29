@@ -1,0 +1,60 @@
+---
+layout: base.njk
+permalink: /construction-services/
+title: "Construction Services in Slidell, LA | Savoie Construction"
+description: "Custom homes, renovations, design/build, outdoor living and commercial work across the Northshore and New Orleans. A trusted name since 1975."
+hero:
+  src: src/images/portfolio/exteriors/white-stucco-two-story-house-arched.jpg
+  alt: "White stucco two story home with arched dormers, a balustrade balcony and arched iron entry doors"
+  h1: "Construction Services in Slidell &amp; the Northshore"
+  jump: { label: "See Our Services", href: "#services" }
+  pos: "--pos-y:60%;--pos-y-sm:55%"
+lede:
+  line: "Building across Slidell, the Northshore and New Orleans since 1975"
+  sub: "A new home on your lot, a kitchen you've wanted to redo for years or a pool house out back. Whatever you're planning, Ross Savoie leads it himself from the first meeting to the final walkthrough."
+closing:
+  src: approved-home/img/design.webp
+  alt: "Great room with a marble waterfall island, coffered ceiling and fireplace"
+---
+{% include "page-hero.njk" %}
+
+<section class="section services tight-top" id="services">
+  <div class="wrap">
+    <div class="services-head">
+      <p class="eyebrow">What we build</p>
+      <h2>Choose where you'd like to start</h2>
+    </div>
+    <div class="tiles">
+      <a class="tile" href="/construction-services/new-construction/">{% img "approved-home/img/newhomes.webp", "White two story custom home with a wide driveway", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 590px" } %}<span class="tile-text"><strong>Custom homes</strong><span>Your lot and your plans, from foundation to final finishes.</span></span></a>
+      <a class="tile" href="/construction-services/renovations-repairs/">{% img "approved-home/img/reno.webp", "White kitchen with a long island and pendant lights", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 590px" } %}<span class="tile-text"><strong>Renovations</strong><span>Kitchens, baths, additions and whole home remodels.</span></span></a>
+      <a class="tile" href="/construction-services/design-build/">{% img "approved-home/img/legacy.webp", "Acadian style custom home with a front porch and arched windows", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 590px" } %}<span class="tile-text"><strong>Design and build</strong><span>House plans, site planning and construction under one roof.</span></span></a>
+      <a class="tile" href="/construction-services/outdoor-spaces/">{% img "approved-home/img/p_pool.webp", "Stone edged pool on a waterfront lawn", { widths: [600, 1000], sizes: "(max-width: 900px) 100vw, 590px" } %}<span class="tile-text"><strong>Outdoor living</strong><span>Pool houses, outdoor kitchens, porches and patios.</span></span></a>
+    </div>
+    <div class="svc-line">
+      <h3>Commercial construction</h3>
+      <div>
+        <p>Alongside our homes, we've built office buildings, shopping centers and apartment complexes across metro New Orleans and the Northshore.</p>
+        <a class="textlink" href="/construction-services/commercial-construction/">See commercial construction</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section promise">
+  <div class="wrap split flip">
+    <div class="split-text">
+      <p class="eyebrow">Working with Savoie</p>
+      <h2>One builder you can reach, start to finish</h2>
+      <p class="lead">The person you meet at your consultation is the person running your job. Ross settles the plans and the price with you, manages the crews and answers your questions himself.</p>
+      <ul class="needs">
+        <li><p class="rq">&ldquo;Ross was a very hands-on project manager and made himself available when we had questions or concerns.&rdquo;</p><p class="rw">Scott McLeod, raised home on Lake Pontchartrain</p></li>
+        <li><p class="rq">&ldquo;The whole project was well orchestrated between all the different subspecialties so there was a continuous flow of progress.&rdquo;</p><p class="rw">Y. K., Houzz review</p></li>
+      </ul>
+    </div>
+    <div class="frame">{% img "src/images/portfolio/living/open-great-room-kitchen-island-toward.jpg", "Open great room from the kitchen island toward a wall of transom windows and French doors overlooking a lake", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
+  </div>
+</section>
+
+{% include "process.njk" %}
+
+{% include "closing.njk" %}

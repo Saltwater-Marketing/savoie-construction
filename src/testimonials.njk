@@ -1,0 +1,47 @@
+---
+layout: base.njk
+permalink: /testimonials/
+title: "Reviews | Savoie Construction"
+description: "Best of Houzz for design and service, rated 4.9 from 26 Houzz reviews. Read what homeowners say about building and renovating with Savoie Construction."
+hero:
+  src: src/images/portfolio/living/living-room-linear-fireplace-neutral-upholstered.jpg
+  alt: "Living room with a linear fireplace, upholstered seating and floor to ceiling windows facing a lake"
+  h1: "Savoie Construction Reviews"
+  jump: { label: "Read the Reviews", href: "#reviews" }
+  pos: "--pos-y:55%;--pos-y-sm:55%"
+closing:
+  src: approved-home/img/closing.webp
+  alt: "Custom home set back under live oaks on a wide lawn"
+---
+{%- from "icons.njk" import stars -%}
+{% include "page-hero.njk" %}
+
+<section class="proof" aria-label="Recognition on Houzz">
+  <div class="wrap proof-row">
+    <a class="hz-logo" href="{{ site.houzz.url }}" target="_blank" rel="noopener"><img src="/img/houzz-logo-white.png" alt="Houzz" width="400" height="91" loading="lazy"></a>
+    <div class="proof-item"><strong>Best of Houzz winner</strong><span>For both design and service</span></div>
+    <a class="rating" href="{{ site.houzz.url }}" target="_blank" rel="noopener"><span class="big">{{ site.houzz.rating }}</span><span><span class="stars big-stars">{{ stars(5) }}</span><span class="rcount">From {{ site.houzz.count }} Houzz reviews</span></span></a>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="head-c">
+      <p class="eyebrow">From our homeowners</p>
+      <h2>In their own words</h2>
+      <p>Every review below is quoted word for word from Houzz.</p>
+    </div>
+    <div class="review-list">
+      {%- for r in reviews %}
+      <figure class="review{% if loop.first %} lead-review{% endif %}">
+        <div class="stars-row" role="img" aria-label="{{ r.rating }} out of 5 stars">{{ stars(r.rating) }}</div>
+        <blockquote>{% for p in r.paragraphs %}<p>{{ p }}</p>{% endfor %}</blockquote>
+        <figcaption>{{ r.name }}<span>{% if r.project %}{{ r.project }} · {% endif %}{{ r.date }}</span></figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+    <p class="more-reviews"><a class="textlink" href="{{ site.houzz.url }}" target="_blank" rel="noopener">Read all {{ site.houzz.count }} reviews on Houzz</a></p>
+  </div>
+</section>
+
+{% include "closing.njk" %}

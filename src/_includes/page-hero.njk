@@ -1,0 +1,22 @@
+<section class="hero page-hero"{% if hero.pos %} style="{{ hero.pos }}"{% endif %}>
+  <div class="hero-photo">
+    {% img hero.src, hero.alt, { widths: [600, 750, 1200, 1600, 2000], sizes: "100vw", priority: true } %}
+  </div>
+  <div class="hero-text">
+    <div class="wrap">
+      <h1>{{ hero.h1 | safe }}</h1>
+      {%- if hero.jump %}
+      <a class="btn btn-ghost" href="{{ hero.jump.href }}">{{ hero.jump.label }}</a>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+{%- if lede %}
+<section class="lede">
+  <div class="wrap">
+    <p class="line">{{ lede.line | safe }}</p>
+    <p class="sub">{{ lede.sub | safe }}</p>
+    <div class="divider" aria-hidden="true"></div>
+  </div>
+</section>
+{%- endif %}

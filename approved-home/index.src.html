@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Custom Home Builder in Slidell, LA | Savoie Construction</title>
+<meta name="description" content="Custom homes and renovations across the Northshore and New Orleans, built by second-generation builder Ross Savoie. A trusted name since 1975.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --copper:#A85A2A; --copper-dark:#8E4A21; --bronze:#2E241E; --line:#EFE4DC; --white:#FFFFFF; --tint:#F8EFE8; --tint-2:#F2E3D8;
+  --serif:'Cormorant Garamond', 'Libre Caslon Text', Georgia, serif;
+  --head:'Jost', 'Futura', 'Avenir Next', 'Segoe UI', sans-serif;
+  --body:'Source Sans 3', 'Source Sans Pro', 'Segoe UI', Helvetica, Arial, sans-serif;
+  --wrap:1200px; --hdr:96px;
+  box-sizing:border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(var(--hdr) + env(safe-area-inset-top, 0px));scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--bronze);font-family:var(--body);font-size:18px;line-height:1.65;font-weight:400;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--copper-dark)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--head);font-weight:500;color:var(--bronze);margin:0;letter-spacing:0.005em}
+h2{font-size:clamp(30px,3.4vw,44px);line-height:1.15}
+h3{font-size:24px;line-height:1.25}
+p{margin:0 0 1em}
+.eyebrow{font-family:var(--head);font-size:18px;color:var(--copper);letter-spacing:0.06em;margin:0 0 10px;font-weight:500}
+.btn{display:inline-block;background:var(--copper);color:#fff;font-family:var(--head);font-weight:500;font-size:17px;letter-spacing:0.03em;text-decoration:none;padding:15px 28px;border-radius:3px;border:0;line-height:1.2;transition:background .2s}
+.btn:hover{background:var(--copper-dark)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.9)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.textlink{font-family:var(--head);font-weight:500;color:var(--copper-dark);text-decoration:none;border-bottom:1.5px solid var(--line);padding-bottom:2px}
+.textlink:hover{border-color:var(--copper)}
+.divider{width:40%;max-width:420px;height:2px;background:var(--copper);margin:0 auto}
+
+/* top strip */
+.strip{background:var(--copper);color:#fff;font-size:15px}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;min-height:40px;gap:16px}
+.strip a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.strip a:hover{text-decoration:underline}
+.strip .group{display:flex;gap:22px;align-items:center}
+.strip svg{width:17px;height:17px;flex:none}
+.stars{display:inline-flex;gap:1px}
+.stars svg{width:14px;height:14px;fill:#fff}
+.strip .short{display:none}
+/* header */
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:#fff}
+header.site .wrap{display:flex;align-items:center;gap:28px;min-height:var(--hdr)}
+.logo img{height:80px;width:auto}
+nav.main{margin-left:auto;display:flex;gap:30px}
+nav.main a{font-family:var(--head);font-weight:500;font-size:17px;color:var(--bronze);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--copper)}
+.hdr-phone{font-family:var(--head);font-weight:500;color:var(--bronze);text-decoration:none;font-size:17px;white-space:nowrap}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;padding:10px;cursor:pointer}
+.menu-btn span{display:block;height:2px;background:var(--bronze);margin:5px 0}
+.mobile-nav{display:none}
+
+/* hero */
+.hero{position:relative}
+.hero-photo{position:relative;height:calc(100vh - var(--hdr) - 39px);min-height:480px;max-height:980px;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+.hero-photo::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(to top, rgba(36,26,20,.62), rgba(36,26,20,0))}
+.hero-text{position:absolute;left:0;right:0;bottom:40px;z-index:2}
+.hero-text .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:32px}
+.hero-text h1{color:#fff;font-size:clamp(36px,3.7vw,54px);line-height:1.08;max-width:17em;margin:0;text-shadow:0 1px 18px rgba(0,0,0,.3)}
+.hero-text .btn{flex:none;margin-bottom:6px}
+
+/* under banner */
+.intro{text-align:center;padding:80px 0 72px}
+.hero-quote .mark{font-family:var(--head);font-size:96px;line-height:.6;color:var(--copper);display:block;margin-bottom:22px}
+.hero-quote blockquote{margin:0 auto 22px;max-width:27em;font-family:var(--head);font-size:clamp(26px,2.7vw,36px);line-height:1.35;font-weight:400}
+.hero-quote .who{font-size:17px;margin-bottom:22px}
+.intro .line{font-family:var(--head);font-size:clamp(22px,2.2vw,28px);font-weight:500;margin:0 auto 14px;max-width:30em;line-height:1.3}
+.intro .sub{max-width:40em;margin:0 auto 40px;font-size:19px}
+
+/* homeowner */
+.tint{background:var(--tint)}
+.promise .split{align-items:stretch}
+.promise .frame{height:100%;min-height:520px}
+.promise .frame img{height:100%;aspect-ratio:auto;object-fit:cover;object-position:60% 50%}
+.promise h2{margin-bottom:16px}
+.promise .lead{font-size:19px;margin-bottom:28px}
+.needs{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:0}
+.needs li{padding:18px 0 18px 22px;border-left:2px solid var(--copper);margin-bottom:6px}
+.promise .split{align-items:stretch}
+.promise .frame{height:100%;min-height:520px}
+.promise .frame img{height:100%;aspect-ratio:auto;object-fit:cover;object-position:60% 50%}
+.frame.tall img{aspect-ratio:4/5}
+.result{font-family:var(--head);font-size:21px;line-height:1.4;margin:0;color:var(--bronze)}
+.ico{width:52px;height:52px;border-radius:50%;background:var(--copper);display:flex;align-items:center;justify-content:center}
+.ico svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.needs h3{font-size:22px;margin:0 0 6px}
+.needs .rq{font-family:var(--head);font-size:19px;line-height:1.45;margin:0 0 4px;font-style:normal}
+.needs .rw{font-size:15px;margin:0;color:var(--copper-dark)}
+.needs p{margin:0;font-size:17px}
+
+/* proof band */
+.proof{background:var(--copper);color:#fff;padding:40px 0}
+.proof-row{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.hz-logo img{width:190px;height:auto}
+.proof-item{border-left:1px solid rgba(255,255,255,.4);border-right:1px solid rgba(255,255,255,.4);padding:4px 48px;text-align:center;flex:1}
+.proof-item strong{display:block;font-family:var(--head);font-weight:500;font-size:26px;line-height:1.2}
+.proof-item span{font-size:17px}
+.rating{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none}
+.rating .big{font-family:var(--head);font-size:64px;line-height:1;font-weight:500}
+.big-stars{display:flex;gap:3px;margin-bottom:6px}
+.big-stars svg{width:22px;height:22px;fill:#fff}
+.rcount{display:block;font-size:16px}
+
+/* split rows */
+.split{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:center}
+.split.flip{grid-template-columns:7fr 5fr}
+.split.flip .split-text{order:2}
+.frame{position:relative}
+.frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1.5px solid var(--copper);z-index:0}
+.split.flip .frame::before{inset:18px 18px -18px -18px}
+.frame img{position:relative;z-index:1;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.section{padding:96px 0}
+.legacy h2{margin-bottom:22px}
+.services-head{text-align:center;max-width:40em;margin:0 auto 64px}
+.services-head h2{margin-bottom:14px}
+.svc + .svc{margin-top:96px}
+.svc h3{margin-bottom:14px}
+.svc-more{text-align:center;margin:88px auto 0;max-width:40em}
+.svc-more p{margin-bottom:28px}
+
+/* process */
+.process{position:relative;color:#fff;overflow:hidden}
+.process .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.process::before{content:"";position:absolute;inset:0;background:rgba(40,30,24,.58);z-index:1}
+.process .wrap{position:relative;z-index:2}
+.process .eyebrow{color:#fff}
+.process h2{text-align:center;margin-bottom:12px;color:#fff}
+.process .lead{text-align:center;max-width:36em;margin:0 auto 56px;font-size:19px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.steps li{text-align:center;background:#fff;color:var(--bronze);padding:30px 22px 32px;border-radius:3px}
+.steps .ico{width:64px;height:64px;margin:0 auto 18px}
+.steps .ico svg{width:30px;height:30px}
+.steps h3{font-size:21px;margin-bottom:8px}
+.steps p{font-size:17px;margin:0}
+.process .cta{text-align:center;margin-top:48px}
+
+/* portfolio */
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:250px;gap:16px}
+.mosaic figure{margin:0;position:relative;overflow:hidden}
+.mosaic figure.big{grid-column:span 2;grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.mosaic a:hover img{transform:scale(1.03)}
+.mosaic figcaption{position:absolute;left:0;bottom:0;background:#fff;color:var(--bronze);font-family:var(--head);font-weight:500;font-size:16px;padding:8px 16px 6px}
+
+/* quote */
+.quote{text-align:center;padding:104px 0;position:relative}
+.quote .mark{font-family:var(--head);font-size:96px;line-height:.6;color:var(--copper);display:block;margin-bottom:18px}
+.quote blockquote{margin:0 auto 22px;max-width:28em;font-family:var(--head);font-size:clamp(24px,2.6vw,34px);line-height:1.35;font-weight:400}
+.quote .who{font-size:17px;margin-bottom:28px}
+.placeholder{background:#FBF3EC;outline:1px dashed var(--copper);padding:2px 6px}
+
+/* visit */
+.visit .grid{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:stretch}
+.map{position:relative;min-height:440px;border:1.5px solid var(--copper);background:#fff;overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map .fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:10px;background:#fff}
+.map .fallback svg{width:44px;height:44px;stroke:var(--copper);fill:none;stroke-width:1.6}
+.visit h2{margin-bottom:18px}
+.visit .addr{font-family:var(--head);font-size:22px;line-height:1.35;margin-bottom:14px}
+.visit .row{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.visit .row svg{width:20px;height:20px;stroke:var(--copper);fill:none;stroke-width:1.7;flex:none}
+.visit .row a{color:var(--bronze)}
+.towns-title{font-family:var(--head);font-weight:500;font-size:19px;margin:30px 0 6px}
+.towns{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.towns li{font-size:16px;padding:6px 14px;border:1px solid var(--copper);color:var(--bronze);background:#fff;border-radius:999px}
+
+/* closing band */
+.closing{position:relative;min-height:560px;display:flex;align-items:center;color:#fff;overflow:hidden}
+.closing img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.closing::before{content:"";position:absolute;inset:0;background:linear-gradient(to right, rgba(36,26,20,.62) 0%, rgba(36,26,20,.35) 45%, rgba(36,26,20,0) 75%);z-index:1}
+.closing .wrap{position:relative;z-index:2;width:100%}
+.closing h2{color:#fff;max-width:12em;margin-bottom:16px}
+.closing p{max-width:30em;font-size:19px;margin-bottom:28px}
+.closing .call{display:block;margin-top:18px;color:#fff;font-size:18px}
+.closing .call a{color:#fff;font-weight:600}
+
+/* footer */
+footer.site{border-top:3px solid var(--copper);padding:72px 0 28px;font-size:16px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.f-grid .logo img{height:72px;margin-bottom:16px}
+.f-title{font-family:var(--head);font-weight:500;font-size:18px;margin:0 0 12px;color:var(--bronze)}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:0 0 8px}
+footer a{color:var(--bronze);text-decoration:none}
+footer a:hover{color:var(--copper-dark)}
+.social{display:flex;gap:8px;margin-top:14px}
+.social a{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%}
+.social svg{width:20px;height:20px;fill:var(--copper)}
+.f-bottom{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:15px}
+
+/* responsive */
+@media (max-width:1080px){
+  nav.main{gap:20px}
+  .hdr-phone{display:none}
+}
+@media (max-width:900px){
+  :root{--hdr:84px}
+  body{font-size:19px}
+  .wrap{padding:0 20px}
+  nav.main{display:none}
+  .menu-btn{display:block}
+  .hdr-book{margin-left:auto}
+  .logo img{height:64px}
+  .mobile-nav.open{display:block;border-top:1px solid var(--line);padding:8px 20px 20px;background:#fff}
+  .mobile-nav a{display:block;font-family:var(--head);font-weight:500;font-size:20px;color:var(--bronze);text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
+  .hero-photo{height:66svh;min-height:420px}
+  .hero-photo img{object-position:50% 58%}
+  .hero-text{position:relative;bottom:auto;padding:22px 0 0}
+  .hero-text .wrap{display:block}
+  .hero-text h1{position:absolute;left:20px;right:20px;bottom:calc(100% + 18px);margin:0;font-size:36px}
+  .hero-text .btn-ghost{color:var(--bronze);border-color:var(--bronze)}
+  .intro{padding:44px 0 44px}
+  .proof-row{flex-direction:column;align-items:center;gap:22px;text-align:center}
+  .proof-item{border:0;padding:0}
+  .frame.tall img{aspect-ratio:3/2}
+  .promise .frame{min-height:0;height:auto}
+  .promise .frame img{aspect-ratio:3/2;height:auto}
+  .visit .grid{grid-template-columns:1fr;gap:36px}
+  .map{min-height:320px}
+  .steps::before{display:none}
+  .split,.split.flip,.areas .split{grid-template-columns:1fr;gap:48px}
+  .split.flip .split-text{order:0}
+  .split .frame{order:-1}
+  .frame::before,.split.flip .frame::before{inset:12px -12px -12px 12px}
+  .section{padding:72px 0}
+  .svc + .svc{margin-top:72px}
+  .steps{grid-template-columns:1fr 1fr}
+  .work-head{flex-direction:column;align-items:start}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:180px;gap:10px}
+  .strip .group{gap:14px}
+  .mosaic figure.big{grid-column:span 2;grid-row:span 1;height:240px}
+  .closing{min-height:520px;align-items:flex-end;padding-bottom:48px}
+  .closing::before{background:linear-gradient(to top, rgba(36,26,20,.7) 0%, rgba(36,26,20,.3) 60%, rgba(36,26,20,0) 100%)}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .f-grid > div:first-child{grid-column:span 2}
+}
+@media (max-width:560px){
+  .strip .long{display:none}.strip .short{display:inline}
+  .strip .hide-sm{display:none}
+  .strip{font-size:14px}
+  header.site .wrap{gap:10px}
+  .logo img{height:56px}
+  .hdr-book{font-size:14px;padding:10px 12px;max-width:150px;text-align:center}
+  .steps{grid-template-columns:1fr}
+  .towns{columns:1}
+}
+@media (max-width:370px){ .logo img{height:48px} .hdr-book{max-width:128px;font-size:13px} }
+
+/* bigger portfolio */
+.work .work-head{margin-bottom:36px}
+.mosaic.wide{max-width:1600px;margin:0 auto;padding:0 32px;grid-template-columns:repeat(4,1fr);grid-auto-rows:320px;gap:14px}
+/* featured */
+.featured{background:#fff;border-top:1px solid var(--line)}
+.feat-head{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:end;margin-bottom:40px}
+.feat-intro{margin:0;font-size:19px}
+.feat-grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:220px;gap:14px}
+.feat-grid figure{margin:0;overflow:hidden}
+.feat-grid img{width:100%;height:100%;object-fit:cover}
+.feat-grid .f1{grid-column:span 4;grid-row:span 2}
+.feat-grid .f2{grid-column:span 2;grid-row:span 2}
+.feat-grid .f3,.feat-grid .f4,.feat-grid .f5{grid-column:span 2;grid-row:span 1;height:260px}
+/* service tiles */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tile{position:relative;display:block;height:420px;overflow:hidden;color:#fff;text-decoration:none}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.tile:hover img{transform:scale(1.03)}
+.tile::after{content:"";position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(to top,rgba(36,26,20,.72),rgba(36,26,20,0))}
+.tile-text{position:absolute;left:28px;right:28px;bottom:24px;z-index:2}
+.tile-text strong{display:block;font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.1;margin-bottom:6px}
+.tile-text span{font-size:17px}
+/* portrait */
+.portrait-slot{position:relative;z-index:1;aspect-ratio:4/5;background:#fff;border:1.5px dashed var(--copper);display:flex;align-items:center;justify-content:center;font-family:var(--head);font-size:18px;color:var(--copper-dark)}
+.legacy .split{grid-template-columns:7fr 5fr}
+/* serif headlines */
+h1,h2,.hero-quote blockquote{font-family:var(--serif);font-weight:600;letter-spacing:0}
+h2{font-size:clamp(34px,3.8vw,50px);line-height:1.1}
+.hero-text h1{font-size:clamp(42px,4.4vw,64px);line-height:1.04}
+.hero-quote blockquote{font-weight:500;font-size:clamp(28px,3vw,40px);line-height:1.3}
+@media (max-width:900px){
+  .mosaic.wide{padding:0 20px;grid-template-columns:1fr 1fr;grid-auto-rows:200px;gap:10px}
+  .feat-head{grid-template-columns:1fr;gap:16px}
+  .feat-grid{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+  .feat-grid .f1{grid-column:span 2;grid-row:span 1;height:240px}
+  .feat-grid .f2{grid-column:span 1;grid-row:span 1}
+  .feat-grid .f3,.feat-grid .f4,.feat-grid .f5{grid-column:span 1;height:auto}
+  .tiles{grid-template-columns:1fr;gap:12px}
+  .tile{height:300px}
+  .legacy .split{grid-template-columns:1fr}
+}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="group">
+      <a href="https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14l-1.5 7.5 5-2.5 5 2.5-1.5-7.5"/></svg><span class="long">Best of Houzz winner for Design and Service</span><span class="short">Best of Houzz winner</span></a>
+      <a class="hide-sm" href="https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927" target="_blank" rel="noopener"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span><span>4.9 on Houzz</span></a>
+    </div>
+    <a href="tel:+19856439546"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span>(985) 643-9546</span></a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Savoie Construction home"><img src="{{img:logo.png}}" alt="Savoie Construction, Quality Custom Homes, Est. 1975" width="224" height="112"></a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Portfolio</a>
+      <a href="#story">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="hdr-phone" href="tel:+19856439546">(985) 643-9546</a>
+    <a class="btn hdr-book" href="#contact">Schedule a Consultation</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" id="mnav" aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#work">Portfolio</a>
+    <a href="#story">Our Story</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:+19856439546">Call (985) 643-9546</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-photo">
+      <img src="{{img:hero.webp}}" alt="Two-story white custom home with black roof and arched entry on a wide lawn" width="2000" height="1333" fetchpriority="high">
+    </div>
+    <div class="hero-text">
+      <div class="wrap">
+        <h1>Custom Homes &amp; Renovations on the Northshore</h1>
+        <a class="btn btn-ghost" href="#work">See Our Work</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro hero-quote">
+    <div class="wrap">
+      <span class="mark" aria-hidden="true">&ldquo;</span>
+      <blockquote>When we were asking around about builder recommendations, the Savoie name kept coming up time and time again. A year after moving into our new home, we now know why.</blockquote>
+      <p class="who">Ben Beaudoin, Houzz review</p>
+      <a class="textlink" href="https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927" target="_blank" rel="noopener">Read all 26 reviews on Houzz</a>
+    </div>
+  </section>
+
+  <section class="section promise">
+    <div class="wrap split">
+      <div class="split-text">
+        <p class="eyebrow">The Savoie experience</p>
+        <h2>The home you've pictured, built with the care you'd give it yourself</h2>
+        <p class="lead">For two generations, Northshore families have trusted Savoie Construction with the homes they've imagined for years. Ross Savoie leads every one himself, from the first plan to the final walkthrough.</p>
+        <ul class="needs">
+          <li><h3>Every detail, done your way</h3><p class="rq">&ldquo;Ross is as particular about details as we are.&rdquo;</p><p class="rw">Melissa Benson</p></li>
+          <li><h3>Moved in on your timeline</h3><p class="rq">&ldquo;I gave [Ross] a pretty strict deadline for completion and he beat it by a couple weeks.&rdquo;</p><p class="rw">Jonathan Hardy</p></li>
+          <li><h3>A builder you can trust completely</h3><p class="rq">&ldquo;If I had to describe Savoie Construction in one word it would be TRUSTWORTHY.&rdquo;</p><p class="rw">Marlene Ertel</p></li>
+        </ul>
+      </div>
+      <div class="frame promise-photo"><img src="{{img:benefits.webp}}" alt="Kitchen with wood cabinets, a long island with bar stools and a breakfast area" width="1400" height="933" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="proof" aria-label="Recognition on Houzz">
+    <div class="wrap proof-row">
+      <a class="hz-logo" href="https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927" target="_blank" rel="noopener"><img src="{{img:houzz_white.png}}" alt="Houzz" width="400" height="91"></a>
+      <div class="proof-item"><strong>Best of Houzz winner</strong><span>For both design and service</span></div>
+      <a class="rating" href="https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927" target="_blank" rel="noopener"><span class="big">4.9</span><span><span class="stars big-stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span><span class="rcount">From 26 Houzz reviews</span></span></a>
+    </div>
+  </section>
+
+  <section class="section work" id="work">
+    <div class="wrap work-head">
+      <div>
+        <p class="eyebrow">Portfolio</p>
+        <h2>Our work</h2>
+      </div>
+      <a class="textlink" href="#work">See the full portfolio</a>
+    </div>
+    <div class="mosaic wide">
+      <figure class="big"><a href="#work"><img src="{{img:p_exterior.webp}}" alt="Raised coastal home with wraparound porches and a stone-edged pool" loading="lazy"></a><figcaption>Exteriors</figcaption></figure>
+      <figure><a href="#work"><img src="{{img:p_kitchen.webp}}" alt="Kitchen with natural wood cabinets and a green island" loading="lazy"></a><figcaption>Kitchens</figcaption></figure>
+      <figure><a href="#work"><img src="{{img:p_bath.webp}}" alt="Walk-in shower with blue marble-look tile and a built-in niche" loading="lazy"></a><figcaption>Baths</figcaption></figure>
+      <figure><a href="#work"><img src="{{img:p_living.webp}}" alt="Primary bedroom with large windows looking out to the water" loading="lazy"></a><figcaption>Living spaces</figcaption></figure>
+      <figure><a href="#work"><img src="{{img:p_boathouse.webp}}" alt="Covered boathouse and dock on the water" loading="lazy"></a><figcaption>Outdoor living</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section featured">
+    <div class="wrap">
+      <div class="feat-head">
+        <div>
+          <p class="eyebrow">Featured home</p>
+          <h2><span class="placeholder">[Featured home name or location]</span></h2>
+        </div>
+        <p class="feat-intro"><span class="placeholder">[Two or three sentences about this home: what the owners wanted, what made it special to build, and one detail Ross is proud of. To be written by the SWM Team.]</span></p>
+      </div>
+      <div class="feat-grid">
+        <figure class="f1"><img src="{{img:f_ext.webp}}" alt="White custom home and guest house with a covered outdoor living area" loading="lazy"></figure>
+        <figure class="f2"><img src="{{img:f_great.webp}}" alt="Great room with a marble waterfall island, coffered ceiling and fireplace" loading="lazy"></figure>
+        <figure class="f3"><img src="{{img:f_bath.webp}}" alt="Primary bath with a freestanding tub and stone accent wall" loading="lazy"></figure>
+        <figure class="f4"><img src="{{img:f_sit.webp}}" alt="Sitting room with paneled walls and an arched window" loading="lazy"></figure>
+        <figure class="f5"><img src="{{img:f_far.webp}}" alt="The home set back on a long lawn framed by trees" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services" id="services">
+    <div class="wrap">
+      <div class="services-head">
+        <p class="eyebrow">What we build</p>
+        <h2>New homes, renovations and everything in between</h2>
+      </div>
+      <div class="tiles">
+        <a class="tile" href="#services"><img src="{{img:newhomes.webp}}" alt="White two-story custom home with a wide driveway" loading="lazy"><span class="tile-text"><strong>Custom homes</strong><span>Your lot and your plans, from foundation to final finishes.</span></span></a>
+        <a class="tile" href="#services"><img src="{{img:reno.webp}}" alt="White kitchen with a long island and pendant lights" loading="lazy"><span class="tile-text"><strong>Renovations</strong><span>Kitchens, baths, additions and whole-home remodels.</span></span></a>
+        <a class="tile" href="#services"><img src="{{img:legacy.webp}}" alt="Acadian-style custom home with a front porch and arched windows" loading="lazy"><span class="tile-text"><strong>Design and build</strong><span>House plans, site planning and construction under one roof.</span></span></a>
+        <a class="tile" href="#services"><img src="{{img:p_pool.webp}}" alt="Stone-edged pool on a waterfront lawn" loading="lazy"><span class="tile-text"><strong>Outdoor living</strong><span>Pools, pool houses, outdoor kitchens and porches.</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section legacy" id="story">
+    <div class="wrap split">
+      <div class="split-text">
+        <p class="eyebrow">Our family</p>
+        <h2>Two generations, one standard</h2>
+        <p>Alvin Savoie started Savoie Construction in Slidell in 1975 and built homes, and a name people trusted, across the Northshore until his passing in 2005.</p>
+        <p>His son Ross joined the company part-time right out of high school and spent years learning the trade under his father. In 2005, Ross took over.</p>
+        <p>Today Ross leads every Savoie project, with Carol <span class="placeholder">[LAST NAME]</span> managing the office and Amanda Savoie handling sales, marketing and real estate.</p>
+        <a class="textlink" href="#story">Read our story</a>
+      </div>
+      <div class="frame portrait"><div class="portrait-slot"><span>[Photo of Ross Savoie]</span></div></div>
+    </div>
+  </section>
+
+  <section class="section process">
+    <img class="bg" src="{{img:process_bg.webp}}" alt="" loading="lazy">
+    <div class="wrap">
+      <p class="eyebrow" style="text-align:center">Our process</p>
+      <h2>How we build your home</h2>
+      <p class="lead">The same steps on every project, so you always know what comes next.</p>
+      <ol class="steps">
+        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Consultation</h3><p>Sit down with us to talk through your lot, your plans, your budget and your timeline.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3z"/><path d="M3 10h7v10M10 4v6M14 10h7"/></svg></span><h3>Plans and pricing</h3><p>We settle the plans, the selections and a clear price before work begins.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4l6 6-3 3-6-6z"/><path d="M11 7L3 15l3 3 8-8"/><path d="M15 15l5 5"/></svg></span><h3>The build</h3><p>We manage construction from site work to the final finishes and keep you updated along the way.</p></li>
+        <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M16 6l3 3M14 8l2 2"/></svg></span><h3>Walkthrough</h3><p>Walk the finished home with us before you get the keys.</p></li>
+      </ol>
+      <div class="cta"><a class="btn" href="#contact">Schedule a Consultation</a></div>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit">
+    <div class="wrap grid">
+      <div class="map">
+        <div class="fallback"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><strong>3735 Pontchartrain Dr., Slidell</strong><a class="textlink" href="https://share.google/uGRz5t7EgHjmBg7r7" target="_blank" rel="noopener">Open in Google Maps</a></div>
+        <iframe title="Map to the Savoie Construction office in Slidell" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3735+Pontchartrain+Dr,+Slidell,+LA+70458&amp;output=embed"></iframe>
+      </div>
+      <div>
+        <p class="eyebrow">Visit the office</p>
+        <h2>Come see us in Slidell</h2>
+        <p class="addr">3735 Pontchartrain Dr.<br>Slidell, LA 70458</p>
+        <p class="row"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="placeholder">[Office hours]</span></p>
+        <p class="row"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:ross@savoieconstruction.com">ross@savoieconstruction.com</a></p>
+        <p class="row"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#A85A2A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><a href="tel:+19856439546">(985) 643-9546</a></p>
+        <p style="margin-top:14px"><a class="textlink" href="https://share.google/uGRz5t7EgHjmBg7r7" target="_blank" rel="noopener">Get directions</a></p>
+        <p class="towns-title">Where we build</p>
+        <ul class="towns"><li>Slidell</li><li>Mandeville</li><li>Covington</li><li>New Orleans</li><li>The Southshore</li><li>Eden Isle</li><li>Lacombe</li><li>Pearl River</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" id="contact">
+    <img src="{{img:closing_bath.webp}}" alt="Primary bath with a freestanding tub, chandelier and stone accent wall" loading="lazy">
+    <div class="wrap">
+      <h2>Let's talk about your home</h2>
+      <p>Tell us about your lot, your plans or the room you want to change.</p>
+      <a class="btn" href="#contact">Schedule a Consultation</a>
+      <span class="call">or call <a href="tel:+19856439546">(985) 643-9546</a></span>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="logo" href="#top"><img src="{{img:logo.png}}" alt="Savoie Construction" width="224" height="112"></a>
+        <p>A Trusted Name Since 1975</p>
+        <div class="social">
+          <a href="https://www.facebook.com/savoieconstruction" target="_blank" rel="noopener" aria-label="Savoie Construction on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg></a>
+          <a href="https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927" target="_blank" rel="noopener" aria-label="Savoie Construction on Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4.2v5.1L18 10.6V21h-4.8v-5.4h-2.4V21H6V3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <p class="f-title">Services</p>
+        <ul><li><a href="#services">Custom Homes</a></li><li><a href="#services">Renovations</a></li><li><a href="#services">Design/Build</a></li><li><a href="#services">Outdoor Living</a></li><li><a href="#services">Commercial</a></li></ul>
+      </div>
+      <div>
+        <p class="f-title">Company</p>
+        <ul><li><a href="#story">Our Story</a></li><li><a href="#work">Portfolio</a></li><li><a href="#work">Reviews</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <p class="f-title">Office</p>
+        <p>3735 Pontchartrain Dr.<br>Slidell, LA 70458<br><a href="tel:+19856439546">(985) 643-9546</a><br><a href="mailto:ross@savoieconstruction.com">ross@savoieconstruction.com</a></p>
+        <p>Louisiana License 880934</p>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 Savoie Construction</span>
+      <a href="https://www.saltwatermarketing.net/" target="_blank" rel="noopener">Website by Saltwater Marketing</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),n=document.getElementById('mnav');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');});});
+})();
+</script>
+</body>
+</html>

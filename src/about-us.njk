@@ -1,0 +1,72 @@
+---
+layout: base.njk
+permalink: /about-us/
+title: "Our Story: Since 1975 | Savoie Construction"
+description: "Alvin Savoie founded Savoie Construction in Slidell in 1975. Today his son Ross, a second-generation builder, carries the name forward on every home."
+hero:
+  src: src/images/portfolio/exteriors/single-story-painted-brick-home-hipped.jpg
+  alt: "Single story painted brick home with a hipped roof and double front door, framed by oak branches"
+  h1: "A Trusted Name Since 1975"
+  jump: { label: "Meet the Family", href: "#team" }
+  pos: "--pos-y:58%;--pos-y-sm:55%"
+lede:
+  line: "Two generations of Savoies building on the Northshore"
+  sub: "What Alvin Savoie started in Slidell in 1975, his son Ross carries forward today, one home at a time."
+closing:
+  src: approved-home/img/closing.webp
+  alt: "Custom home set back under live oaks on a wide lawn"
+---
+{%- from "icons.njk" import stars -%}
+{% include "page-hero.njk" %}
+
+<section class="section legacy tight-top">
+  <div class="wrap split">
+    <div class="split-text">
+      <p class="eyebrow">Our family</p>
+      <h2>Two Generations. One Standard.</h2>
+      <p>Alvin Savoie founded Savoie Construction in Slidell in 1975. He built homes, and a reputation for quality and service, across the Northshore until his passing in 2005.</p>
+      <p>His son Ross grew up around those job sites. He joined the company part time right out of high school and spent years learning the trade from his father.</p>
+      <p>When Alvin passed in 2005, Ross took over. He still leads every Savoie project himself, carrying on the standard of quality and service his father built the name on.</p>
+      <p>After Hurricane Katrina, Savoie Construction helped hundreds of families on both sides of Lake Pontchartrain repair and rebuild.</p>
+    </div>
+    <div class="frame">{% img "src/images/portfolio/exteriors/painted-white-brick-home-hipped-roof.jpg", "Painted white brick home with a hipped roof and an attached garage behind a curved drive", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
+  </div>
+</section>
+
+<section class="section featured" id="team">
+  <div class="wrap">
+    <div class="head-c">
+      <p class="eyebrow">The Savoie team</p>
+      <h2>The people you'll work with</h2>
+    </div>
+    <div class="team">
+      <figure>
+        <div class="shot"><div class="portrait-slot"><span>[Photo of Ross Savoie]</span></div></div>
+        <figcaption><h3>Ross Savoie</h3><p class="role">Owner, second generation</p><p>Ross leads every Savoie project, from the first plan to the final walkthrough.</p></figcaption>
+      </figure>
+      <figure>
+        <div class="shot">{% img "approved-home/img/team_carol.webp", "Carol, office manager at Savoie Construction", { widths: [400, 600], sizes: "(max-width: 900px) 100vw, 380px" } %}</div>
+        <figcaption><h3>Carol {% if site.team.carolLastName %}{{ site.team.carolLastName }}{% else %}<span class="placeholder">[LAST NAME]</span>{% endif %}</h3><p class="role">Office manager</p><p>Carol manages the Savoie office in Slidell.</p></figcaption>
+      </figure>
+      <figure>
+        <div class="shot">{% img "approved-home/img/team_amanda.webp", "Amanda Savoie, realtor, sales and marketing at Savoie Construction", { widths: [400, 600], sizes: "(max-width: 900px) 100vw, 380px" } %}</div>
+        <figcaption><h3>Amanda Savoie</h3><p class="role">Realtor, sales and marketing</p><p>Amanda handles sales and marketing, and helps clients find the right lot for the home they want to build.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="Recognition">
+  <div class="wrap recog">
+    <div><strong>Best of Houzz winner</strong><span>For both design and service</span></div>
+    <div><strong>{{ site.houzz.rating }} on Houzz</strong><span>From {{ site.houzz.count }} homeowner reviews</span></div>
+    <div><strong>Family owned</strong><span>In Slidell since 1975 · {{ site.license }}</span></div>
+  </div>
+</section>
+
+{% set processTitle = "How Ross runs every job" %}
+{% include "process.njk" %}
+
+{% include "visit.njk" %}
+
+{% include "closing.njk" %}

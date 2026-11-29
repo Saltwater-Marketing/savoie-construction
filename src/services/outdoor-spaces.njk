@@ -1,0 +1,51 @@
+---
+layout: base.njk
+permalink: /construction-services/outdoor-spaces/
+title: "Outdoor Living Spaces, Slidell LA | Savoie Construction"
+description: "Pool houses, porches and outdoor spaces built to match your home across Slidell, Mandeville, Covington and New Orleans. Building since 1975."
+crumbs: "Outdoor Living"
+hero:
+  src: src/images/portfolio/outdoor/courtyard-pool-framed-painted-white-brick.jpg
+  alt: "Courtyard pool framed by painted white brick wings, a covered loggia and steel framed French doors"
+  h1: "Outdoor Living on the Northshore"
+  jump: { label: "See Outdoor Spaces", href: "#work" }
+  pos: "--pos-y:60%;--pos-y-sm:60%"
+lede:
+  line: "Porches, pool houses and outdoor kitchens built to match your home"
+  sub: "Louisiana evenings are made for the back porch. We build covered patios, pool houses and outdoor kitchens that look and live like part of the house."
+---
+{%- set out = portfolio | inCat("outdoor") | landscape -%}
+{%- set closing = { src: "approved-home/img/p_boathouse.webp", alt: "Covered boathouse and dock on the water", h2: "Let's talk about your backyard", p: "Tell us how you'd like to spend time outside, and what you've got to work with." } -%}
+{%- set row = { eyebrow: "Portfolio", h2: "Outdoor spaces we've built", link: "/gallery/#outdoor", linkLabel: "See every outdoor space", photos: [out[8], out[6], out[3], out[7], out[9]] } -%}
+{% include "page-hero.njk" %}
+
+<section class="section promise tight-top">
+  <div class="wrap split">
+    <div class="split-text">
+      <p class="eyebrow">What we build outside</p>
+      <h2>More of your home, outside</h2>
+      <ul class="points">
+        <li><h3>Covered porches and patios</h3><p>Deep porches with ceiling fans and fireplaces, facing the lawn or the water.</p></li>
+        <li><h3>Pool houses and cabanas</h3><p>A place to change, cook and cool off, finished to match the main house.</p></li>
+        <li><h3>Outdoor kitchens</h3><p>Grills, counters and seating where the cook stays part of the party.</p></li>
+        <li><h3>Around your pool</h3><p>We work with your pool builder on the patio, cabana and kitchen around it, and can recommend one if you don't have a builder yet.</p></li>
+      </ul>
+    </div>
+    <div class="frame">{% img out[0].src, out[0].alt, { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
+  </div>
+</section>
+
+<section class="section promise">
+  <div class="wrap split flip">
+    <div class="split-text">
+      <p class="eyebrow">Built for the Gulf Coast</p>
+      <h2>Made to handle Louisiana weather</h2>
+      <p class="lead">Outdoor spaces here face sun, humidity and Gulf Coast storms. We build porches, pool houses and outdoor kitchens carefully, with quality materials chosen for this climate.</p>
+    </div>
+    <div class="frame">{% img out[5].src, out[5].alt, { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
+  </div>
+</section>
+
+{% include "photo-row.njk" %}
+
+{% include "closing.njk" %}

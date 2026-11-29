@@ -1,0 +1,15 @@
+<section class="section process">
+  {% img "approved-home/img/process_bg.webp", "", { widths: [800, 1200, 1800], sizes: "100vw", cls: "bg" } %}
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">Our process</p>
+    <h2>{{ processTitle or "How we build your home" }}</h2>
+    <p class="lead">The same steps on every project, so you always know what comes next.</p>
+    <ol class="steps">
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Consultation</h3><p>Sit down with us to talk through your lot, your plans, your budget and your timeline.</p></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3z"/><path d="M3 10h7v10M10 4v6M14 10h7"/></svg></span><h3>Plans and pricing</h3><p>We settle the plans, the selections and a clear price before work begins.</p></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4l6 6-3 3-6-6z"/><path d="M11 7L3 15l3 3 8-8"/><path d="M15 15l5 5"/></svg></span><h3>The build</h3><p>We manage construction from site work to the final finishes and keep you updated along the way.</p></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M16 6l3 3M14 8l2 2"/></svg></span><h3>Walkthrough</h3><p>Walk the finished home with us before you get the keys.</p></li>
+    </ol>
+    <div class="cta"><a class="btn" href="{{ site.cta.href }}">{{ site.cta.label }}</a></div>
+  </div>
+</section>

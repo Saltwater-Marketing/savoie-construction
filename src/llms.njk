@@ -1,0 +1,25 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# Savoie Construction
+
+> Custom home builder and general contractor in Slidell, Louisiana, founded by Alvin Savoie in 1975 and led today by his son Ross Savoie, the second generation. Builds custom homes and renovations across Slidell, Mandeville, Covington, New Orleans and the Northshore. Best of Houzz winner for design and service, rated {{ site.houzz.rating }} from {{ site.houzz.count }} Houzz reviews.
+
+- Phone: {{ site.phone }}
+- Email: {{ site.email }}
+- Office: {{ site.address.street }}, {{ site.address.city }}, {{ site.address.state }} {{ site.address.zip }}
+- {{ site.license }}
+- Next step: {{ site.cta.label }} at {{ site.url }}{{ site.cta.href }}
+
+## Pages
+
+- [Home]({{ site.url }}/): custom homes and renovations on the Northshore
+- [Construction services]({{ site.url }}/construction-services/)
+{%- for c in site.nav[0].children %}
+- [{{ c.label }}]({{ site.url }}{{ c.href }})
+{%- endfor %}
+- [Portfolio]({{ site.url }}/gallery/): exteriors, kitchens, baths, living spaces and outdoor living
+- [Our story]({{ site.url }}/about-us/): two generations since 1975
+- [Reviews]({{ site.url }}/testimonials/): Houzz reviews quoted word for word
+- [Contact]({{ site.url }}/contact-us/): consultation form, office address and map

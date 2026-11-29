@@ -1,0 +1,9 @@
+<section class="closing" id="contact">
+  {% img closing.src, closing.alt, { widths: [750, 1200, 1800], sizes: "100vw" } %}
+  <div class="wrap">
+    <h2>{{ closing.h2 or "Let's talk about your home" }}</h2>
+    <p>{{ closing.p or "Tell us about your lot, your plans or the room you want to change." }}</p>
+    <a class="btn" href="{{ site.cta.href }}">{{ site.cta.label }}</a>
+    <span class="call">or call <a href="{{ site.phoneHref }}">{{ site.phone }}</a></span>
+  </div>
+</section>

@@ -1,0 +1,20 @@
+{%- from "icons.njk" import phone, clock, mail -%}
+<section class="section visit" id="visit">
+  <div class="wrap grid">
+    <div class="map">
+      <div class="fallback"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><strong>{{ site.address.street }}, {{ site.address.city }}</strong><a class="textlink" href="{{ site.mapsUrl }}" target="_blank" rel="noopener">Open in Google Maps</a></div>
+      <iframe title="Map to the Savoie Construction office in Slidell" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{{ site.mapEmbed }}"></iframe>
+    </div>
+    <div>
+      <p class="eyebrow">Visit the office</p>
+      <h2>Come see us in Slidell</h2>
+      <p class="addr">{{ site.address.street }}<br>{{ site.address.city }}, {{ site.address.state }} {{ site.address.zip }}</p>
+      <p class="row">{{ clock() }}{% if site.hours %}<span>{{ site.hours }}</span>{% else %}<span class="placeholder">[Office hours]</span>{% endif %}</p>
+      <p class="row">{{ mail() }}<a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p class="row">{{ phone("#A85A2A") }}<a href="{{ site.phoneHref }}">{{ site.phone }}</a></p>
+      <p style="margin-top:14px"><a class="textlink" href="{{ site.mapsUrl }}" target="_blank" rel="noopener">Get directions</a></p>
+      <p class="towns-title">Where we build</p>
+      <ul class="towns">{% for t in site.towns %}<li>{{ t }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>

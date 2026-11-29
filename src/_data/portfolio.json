@@ -1,0 +1,920 @@
+[
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/painted-white-brick-two-story-home.jpg",
+  "alt": "Painted white brick two-story home with arched loggia, steel-framed windows, gas lanterns and dark garage door",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": "custom-homes"
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/white-stucco-two-story-house-arched.jpg",
+  "alt": "White stucco two-story house with arched dormers, black downspouts, a balustrade balcony and arched iron entry doors",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": "services"
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/one-story-house-board-batten-siding.jpg",
+  "alt": "One-story house with board-and-batten siding, whitewashed brick, cedar porch posts, metal porch roof and dormers",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/single-story-painted-brick-home-hipped.jpg",
+  "alt": "Single-story painted brick home with hipped roof, double front door and wide concrete motor court",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": "about"
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/painted-brick-home-hipped-roof-louvered.jpg",
+  "alt": "Painted brick home with hipped roof, louvered shutters and lake view beside the house",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/rear-elevation-painted-brick-home-hipped.jpg",
+  "alt": "Rear elevation of painted brick home with hipped roof and deep columned porch facing a broad lawn",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/raised-waterfront-home-blue-lap-siding.jpg",
+  "alt": "Raised waterfront home with blue lap siding, wraparound porch and cedar louvered screens below",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/rear-raised-home-concrete-block-piers.jpg",
+  "alt": "Rear of raised home on concrete block piers with deep porch, cable railing and stone-faced pool in the lawn",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/three-story-raised-home-wraparound-porch.jpg",
+  "alt": "Three-story raised home with wraparound porch, rooftop deck and open ground level on block piers",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/painted-white-brick-home-hipped-roof.jpg",
+  "alt": "Painted white brick home with hipped roof and attached garage behind a curved concrete motor court",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/two-story-white-stucco-house-dark.jpg",
+  "alt": "Two-story white stucco house with a dark hip roof set back on a wide wooded lot with a large lawn",
+  "w": 2000,
+  "h": 1334,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/side-view-white-stucco-house-attached.jpg",
+  "alt": "Side view of a white stucco house with an attached two-car garage, wide concrete drive and a pool house beyond",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/rear-view-white-stucco-house-separate.jpg",
+  "alt": "Rear view of a white stucco house and separate pool house across a broad lawn edged by pines",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "exteriors",
+  "src": "src/images/portfolio/exteriors/rear-elevation-brick-lap-siding-house.jpg",
+  "alt": "Rear elevation of a brick and lap siding house with a covered porch, plantation shutters and a wide lawn",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/kitchen-white-panel-cabinets-full-height.jpg",
+  "alt": "Kitchen with white panel cabinets, full-height quartzite backsplash, range hood and island with stools",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/galley-view-quartzite-island-pro-range.jpg",
+  "alt": "Galley view of quartzite island and pro range under a stainless hood with veined slab backsplash",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/kitchen-hickory-shaker-cabinets-green-island.jpg",
+  "alt": "Kitchen with hickory shaker cabinets, green island with wood top, glass pendants and geometric tile behind the hood",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/white-kitchen-large-quartzite-island-acrylic.jpg",
+  "alt": "White kitchen with large quartzite island, acrylic stools, plaster range hood and glossy handmade tile backsplash",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/kitchen-charcoal-shaker-cabinets-brass-pulls.jpg",
+  "alt": "Kitchen with charcoal shaker cabinets, brass pulls, a quartz island, green pendants and a painted brick wall",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/white-shaker-kitchen-waterfall-quartz-island.jpg",
+  "alt": "White shaker kitchen with a waterfall quartz island, acrylic stools, brass lantern pendants and plaster hood",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": "renovations"
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/waterfall-quartz-island-farmhouse-sink-opening.jpg",
+  "alt": "Waterfall quartz island with a farmhouse sink opening to a coffered great room and vaulted dining room",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/kitchen-stained-maple-shaker-cabinets-large.jpg",
+  "alt": "Kitchen with stained maple shaker cabinets, a large quartz island, hammered dome pendants and herringbone tile",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/kitchen-dining-area-natural-hickory-cabinets.jpg",
+  "alt": "Kitchen and dining area with natural hickory cabinets, green painted island, patterned tile hood wall and French doors",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/wet-bar-navy-shaker-cabinets-floating.jpg",
+  "alt": "Wet bar with navy shaker cabinets, floating walnut shelves, quartzite counter and beverage cooler",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/galley-view-white-shaker-cabinets-quartzite.jpg",
+  "alt": "Galley view of white shaker cabinets, quartzite counters, farmhouse sink and plaster hood with brass sconces",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/kitchen-island-built-ovens-opening-dining.jpg",
+  "alt": "Kitchen island and built-in ovens opening to a dining area lined with tall steel-framed windows",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/kitchen-white-upper-cabinets-curved-range.jpg",
+  "alt": "Kitchen with white upper cabinets, a curved range hood, pot filler, floating walnut shelves and quartz counters",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/butler-s-pantry-white-shaker-cabinets.jpg",
+  "alt": "Butler's pantry with white shaker cabinets, brass pulls, arabesque tile, wine fridge and built-in coffee maker",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/galley-view-stained-shaker-cabinets-wood.jpg",
+  "alt": "Galley view of stained shaker cabinets, a wood-wrapped range hood, pot filler and herringbone backsplash",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "kitchens",
+  "src": "src/images/portfolio/kitchens/green-island-butcher-block-top-swivel.jpg",
+  "alt": "Green island with butcher-block top and swivel stools beside a green marble fireplace with beam mantel",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/bath-navy-glazed-zellige-style-tile.jpg",
+  "alt": "Bath with navy glazed zellige-style tile, a freestanding tub, brushed gold wall-mount filler and glass shower",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": "gallery"
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/double-vanity-brushed-gold-faucets-arched.jpg",
+  "alt": "Double vanity with brushed gold faucets, arched black mirrors, a fluted wood wall and navy tile beyond",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/bath-marble-top-oak-vanity-frameless.jpg",
+  "alt": "Bath with marble-top oak vanity, frameless glass walk-in shower with rain head and bench",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/walk-shower-frameless-glass-panel-large.jpg",
+  "alt": "Walk-in shower with frameless glass panel, large-format gray tile, rain head and upholstered bench beside oak cabinet",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/guest-bath-frameless-glass-shower-large.jpg",
+  "alt": "Guest bath with frameless glass shower, large-format gray tile and oak vanity with marble top",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/bath-glass-enclosed-shower-rain-head.jpg",
+  "alt": "Bath with glass-enclosed shower, rain head, mosaic shower floor and oak vanity with marble top",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/powder-room-reclaimed-oak-vanity-marble.jpg",
+  "alt": "Powder room with reclaimed oak vanity, marble top, undermount sink and frameless mirror",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/primary-bath-double-vanity-natural-hickory.jpg",
+  "alt": "Primary bath double vanity in natural hickory with linen towers, quartz top and matte black faucets",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/walk-shower-clad-blue-onyx-look.jpg",
+  "alt": "Walk-in shower clad in blue onyx-look porcelain slabs with hex mosaic floor, niche and matte black fixtures",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/hall-bath-charcoal-shaker-vanity-quartz.jpg",
+  "alt": "Hall bath with charcoal shaker vanity, quartz top, brushed brass fixtures and marble-look tub surround",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/primary-bath-freestanding-soaking-tub-wall.jpg",
+  "alt": "Primary bath with freestanding soaking tub, wall-mounted brass filler, marble wainscot and hex mosaic floor",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/bath-double-marble-vanity-aged-brass.jpg",
+  "alt": "Bath with a double marble vanity, aged brass bridge faucets, scalloped mirrors and a frameless glass shower",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/guest-bath-white-subway-tile-sliding.jpg",
+  "alt": "Guest bath with white subway tile, a sliding glass shower door, hex marble floor and bronze fixtures",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/primary-bath-long-shaker-vanity-quartz.jpg",
+  "alt": "Primary bath with a long shaker vanity, quartz top, drop-in tub with marble-look surround and glass shower",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/walk-shower-marble-look-porcelain-walls.jpg",
+  "alt": "Walk-in shower with marble-look porcelain walls, a built-in bench, handheld sprayer and frameless glass",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/bath-oak-furniture-style-vanity-marble.jpg",
+  "alt": "Bath with oak furniture-style vanity, marble top, tall frameless mirror and matching oak armoire",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/guest-bath-gray-shaker-vanity-quartz.jpg",
+  "alt": "Guest bath with gray shaker vanity, quartz top, matte black faucet and marble mosaic floor leading to a closet",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/tub-shower-handmade-white-subway-tile.jpg",
+  "alt": "Tub-shower with handmade white subway tile, frameless glass panel, penny tile floor and plantation shutters",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/pool-bath-white-shaker-vanity-quartz.jpg",
+  "alt": "Pool bath with a white shaker vanity, quartz top, matte black faucet and black cylinder sconces",
+  "w": 2000,
+  "h": 1334,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/powder-room-white-vanity-bronze-faucet.jpg",
+  "alt": "Powder room with a white vanity, bronze faucet, round mirror with brass bar sconce and a tall window",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "baths",
+  "src": "src/images/portfolio/baths/guest-bath-gray-green-glazed-subway.jpg",
+  "alt": "Guest bath with gray-green glazed subway tile shower, frameless glass, shaker vanity and quartzite top",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/living-room-linear-fireplace-neutral-upholstered.jpg",
+  "alt": "Living room with linear fireplace, neutral upholstered seating and floor-to-ceiling windows facing a lake",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": "reviews"
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/open-great-room-kitchen-island-toward.jpg",
+  "alt": "Open great room from the kitchen island toward a wall of transom windows and French doors overlooking a lake",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": "design-build"
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/bedroom-carved-oak-bed-large-format.jpg",
+  "alt": "Bedroom with carved oak bed, large-format tile floor and wide windows looking onto a lake and boathouse",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/open-living-room-slipcovered-sectional-round.jpg",
+  "alt": "Open living room with slipcovered sectional and round oak table, dining area and white kitchen beyond",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/dining-room-tall-steel-framed-windows.jpg",
+  "alt": "Dining room with tall steel-framed windows, gilt ring chandelier and white oak floors overlooking a covered porch",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/entry-foyer-arched-black-iron-double.jpg",
+  "alt": "Entry foyer with arched black iron double doors, full-height wall paneling and a curved stair with iron balusters",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": "contact"
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/dining-room-vaulted-ceiling-cedar-beam.jpg",
+  "alt": "Dining room with a vaulted ceiling, cedar beam, glass prism chandelier and a gable wall of windows facing the pool",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/living-room-centered-cast-stone-fireplace.jpg",
+  "alt": "Living room centered on a cast stone fireplace with linen sofas, oak coffee table and tall windows",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/open-living-area-slipcovered-chairs-large.jpg",
+  "alt": "Open living area with slipcovered chairs, large-format tile floor and fireplace, kitchen beyond",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/bedroom-carved-oak-bed-brass-table.jpg",
+  "alt": "Bedroom with carved oak bed, brass table lamp and corner windows overlooking a lake",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/living-room-wide-plank-wood-floors.jpg",
+  "alt": "Living room with wide-plank wood floors, crown molding, wood entry door with transom and marsh views",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/living-room-marble-fireplace-surround-built.jpg",
+  "alt": "Living room with marble fireplace surround, built-in cabinets, iron chandelier and steel-framed doors to a porch",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/bedroom-tray-ceiling-tall-steel-framed.jpg",
+  "alt": "Bedroom with tray ceiling, tall steel-framed window, linen drapery and white oak floors",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/guest-bedroom-iron-bed-tall-steel.jpg",
+  "alt": "Guest bedroom with iron bed, tall steel-framed window and linen drapery over white oak floors",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/living-room-black-painted-brick-fireplace.jpg",
+  "alt": "Living room with a black painted brick fireplace, reclaimed wood mantel, arched built-in shelves and French doors",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/open-living-area-black-brick-fireplace.jpg",
+  "alt": "Open living area with a black brick fireplace, arched hallway to a wood front door and a kitchen beyond",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/front-room-twin-built-bookcases-framing.jpg",
+  "alt": "Front room with twin built-in bookcases framing an arched opening, arched windows and plank flooring",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/small-sitting-room-gray-raised-panel.jpg",
+  "alt": "Small sitting room with gray raised-panel wainscoting, an arched window, swivel chairs and woven poufs",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/home-office-full-height-picture-frame.jpg",
+  "alt": "Home office with full-height picture-frame wall molding, a crystal and gold chandelier and a tall window",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/vaulted-great-room-stained-beams-plantation.jpg",
+  "alt": "Vaulted great room with stained beams and plantation shutters opening to a kitchen with stained shaker cabinets",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/bedroom-oak-armoire-panel-headboard-paired.jpg",
+  "alt": "Bedroom with oak armoire, panel headboard and paired windows framing a lake view",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/home-office-transom-windows-large-format.jpg",
+  "alt": "Home office with transom windows, large-format tile floor and a carved wood desk along one wall",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/living-room-two-sofas-wide-plank.jpg",
+  "alt": "Living room with two sofas, wide-plank floors and a marble-tiled fireplace with rough-sawn beam mantel",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/upstairs-game-room-wide-plank-oak.jpg",
+  "alt": "Upstairs game room with wide-plank oak floors, plantation shutters and iron stair railing",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/dining-room-twin-arched-windows-crown.jpg",
+  "alt": "Dining room with twin arched windows, crown molding, a bronze tiered pendant and wood-look plank floors",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/bedroom-gold-drum-pendant-french-doors.jpg",
+  "alt": "Bedroom with a gold drum pendant, French doors to the backyard and wood-look plank flooring",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/bedroom-fluted-terracotta-ceiling-light-wide.jpg",
+  "alt": "Bedroom with a fluted terracotta ceiling light, wide window to the trees and a vintage-style area rug",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/laundry-room-stacked-front-load-washer.jpg",
+  "alt": "Laundry room with a stacked front-load washer and dryer, white shaker cabinets and a fold-down counter",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/arched-wall-niche-reclaimed-wood-floating.jpg",
+  "alt": "Arched wall niche with reclaimed wood floating shelves over a built-in cabinet with a soapstone-look top",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/laundry-room-white-shaker-cabinets-acrylic.jpg",
+  "alt": "Laundry room with white shaker cabinets, acrylic and brass pulls, quartz counter and a bronze pull-down faucet",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/breakfast-room-plantation-shutters-drum-chandelier.jpg",
+  "alt": "Breakfast room with plantation shutters, a drum chandelier, wide-plank oak floors and a door to the covered porch",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/laundry-room-stained-shaker-cabinets-raised.jpg",
+  "alt": "Laundry room with stained shaker cabinets and a raised pet-washing station tiled in glazed teal subway tile",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/guest-bedroom-upholstered-tufted-bed-crown.jpg",
+  "alt": "Guest bedroom with upholstered tufted bed, crown molding, woven shade and wide-plank oak floors",
+  "w": 2000,
+  "h": 1333,
+  "q": 2,
+  "hero": ""
+ },
+ {
+  "cat": "living",
+  "src": "src/images/portfolio/living/bedroom-tray-ceiling-plantation-shutters-wide.jpg",
+  "alt": "Bedroom with a tray ceiling, plantation shutters and wide-plank oak floors",
+  "w": 2000,
+  "h": 1333,
+  "q": 2,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/deep-covered-back-porch-square-columns.jpg",
+  "alt": "Deep covered back porch with square columns, tongue-and-groove ceiling, fire table and French doors",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/covered-wraparound-porch-composite-decking-pine.jpg",
+  "alt": "Covered wraparound porch with composite decking, pine tongue-and-groove ceiling and cable railing over a river",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/porch-cable-railing-stairs-down-stone.jpg",
+  "alt": "Porch with cable railing and stairs down to a stone-coped lap pool on the riverbank",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/raised-pool-flagstone-coping-tanning-ledge.jpg",
+  "alt": "Raised pool with flagstone coping and tanning ledge set in turf beside a river and wooden dock",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/pool-attached-spa-tanning-ledge-loungers.jpg",
+  "alt": "Pool with attached spa, tanning ledge loungers and pale shellstone decking beside a painted white brick wing",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/courtyard-pool-framed-painted-white-brick.jpg",
+  "alt": "Courtyard pool framed by painted white brick wings, covered loggia and steel-framed French doors",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": "outdoor"
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/pool-house-outdoor-kitchen-whitewashed-brick.jpg",
+  "alt": "Pool house outdoor kitchen with a whitewashed brick island, granite tops, stainless grill and arched opening",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/pool-patterned-waterline-tile-scalloped-umbrellas.jpg",
+  "alt": "Pool with patterned waterline tile, scalloped umbrellas and loungers before a white stucco gable with tall windows",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/rectangular-pool-attached-spa-wide-concrete.jpg",
+  "alt": "Rectangular pool with an attached spa, wide concrete deck, loungers and scalloped umbrellas behind a white stucco house",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/white-stucco-pool-house-arched-opening.jpg",
+  "alt": "White stucco pool house with an arched opening, dormer and lantern sconces beside a pool with a raised spa",
+  "w": 2000,
+  "h": 1333,
+  "q": 5,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/covered-patio-cast-stone-pavers-lounge.jpg",
+  "alt": "Covered patio with cast stone pavers, lounge chairs and a gas fire table looking out to a lawn and lake",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/view-between-square-porch-columns-paver.jpg",
+  "alt": "View between square porch columns over paver-and-gravel walk, lawn, live oaks and a lake with boathouse",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/water-level-view-pool-raised-covered.jpg",
+  "alt": "Water-level view across a pool to a raised covered loggia with gas lanterns and steel-framed doors",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/shellstone-steps-rising-stucco-retaining-wall.jpg",
+  "alt": "Shellstone steps rising through a stucco retaining wall to a fenced pool terrace flanked by palms",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/covered-patio-stained-wood-plank-ceiling.jpg",
+  "alt": "Covered patio with a stained wood plank ceiling, black fan, stucco fireplace with TV and transom French doors",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/pool-house-lounge-wood-plank-ceiling.jpg",
+  "alt": "Pool house lounge with a wood plank ceiling, stucco fireplace with cedar mantel and open sides to the fenced pool yard",
+  "w": 2000,
+  "h": 1333,
+  "q": 4,
+  "hero": ""
+ },
+ {
+  "cat": "outdoor",
+  "src": "src/images/portfolio/outdoor/covered-back-porch-stained-tongue-groove.jpg",
+  "alt": "Covered back porch with a stained tongue-and-groove ceiling, white columns and rocking chairs facing a lawn",
+  "w": 2000,
+  "h": 1333,
+  "q": 3,
+  "hero": ""
+ }
+]

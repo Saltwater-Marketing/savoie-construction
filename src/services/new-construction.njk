@@ -1,0 +1,45 @@
+---
+layout: base.njk
+permalink: /construction-services/new-construction/
+title: "Custom Homes on the Northshore | Savoie Construction"
+description: "Ross Savoie builds custom homes in Slidell, Mandeville, Covington and New Orleans, from first plans to final walkthrough. A trusted name since 1975."
+crumbs: "Custom Homes"
+hero:
+  src: src/images/portfolio/exteriors/painted-white-brick-two-story-home.jpg
+  alt: "Painted white brick two story home with an arched loggia, steel framed windows and gas lanterns"
+  h1: "Custom Homes on the Northshore"
+  jump: { label: "See Our Homes", href: "#work" }
+  pos: "--pos-y:62%;--pos-y-sm:60%"
+lede:
+  line: "Your lot, your plans, built by a name the Northshore has trusted since 1975"
+  sub: "A raised home on Lake Pontchartrain, an Acadian cottage with a deep front porch, a white brick two story on a wooded lot. Bring us the home you've been picturing and we'll build it with you."
+---
+{%- set ext = portfolio | inCat("exteriors") | landscape -%}
+{%- set closing = { src: "approved-home/img/f_ext.webp", alt: "White custom home and guest house with a covered outdoor living area", h2: "Let's talk about your new home", p: "Tell us about your lot, your plans and when you'd like to move in." } -%}
+{%- set quote = { text: "It was the first time we built a house and needless to say we needed a lot of guidance. Ross and his team were wonderful to work with.", who: "Stan and Lisa Hampton" } -%}
+{%- set row = { eyebrow: "Portfolio", h2: "Homes we've built", link: "/gallery/#exteriors", linkLabel: "See every exterior", photos: [ext[3], ext[1], ext[6], ext[7], ext[2]] } -%}
+{% include "page-hero.njk" %}
+
+<section class="section promise tight-top">
+  <div class="wrap split">
+    <div class="split-text">
+      <p class="eyebrow">Building with Savoie</p>
+      <h2>A home built around the way you live</h2>
+      <p class="lead">You already know where the family will gather, which view you want from the kitchen and how the mornings should feel. We turn those ideas into a plan, settle a clear price with you, then build it.</p>
+      <ul class="points">
+        <li><h3>Bring your own plans</h3><p>Working with an architect? We'll build from their drawings and work alongside them through construction.</p></li>
+        <li><h3>Or start from one of ours</h3><p>Ross can walk you through homes we've built and help adapt a plan to your lot, your family and your budget.</p></li>
+        <li><h3>Still looking for land?</h3><p>Amanda Savoie, our realtor, can help you find a lot that fits the home you want.</p></li>
+      </ul>
+    </div>
+    <div class="frame">{% img "src/images/portfolio/exteriors/one-story-house-board-batten-siding.jpg", "One story home with board and batten siding, whitewashed brick and cedar porch posts", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
+  </div>
+</section>
+
+{% include "quote.njk" %}
+
+{% include "photo-row.njk" %}
+
+{% include "process.njk" %}
+
+{% include "closing.njk" %}

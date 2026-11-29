@@ -1,0 +1,88 @@
+{
+  "name": "Savoie Construction",
+  "url": "https://savoieconstruction.com",
+  "slogan": "A Trusted Name Since 1975",
+  "founded": "1975",
+  "phone": "(985) 643-9546",
+  "phoneHref": "tel:+19856439546",
+  "email": "ross@savoieconstruction.com",
+  "address": {
+    "street": "3735 Pontchartrain Dr.",
+    "city": "Slidell",
+    "state": "LA",
+    "zip": "70458"
+  },
+  "mapsUrl": "https://share.google/uGRz5t7EgHjmBg7r7",
+  "mapEmbed": "https://www.google.com/maps?q=3735+Pontchartrain+Dr,+Slidell,+LA+70458&output=embed",
+  "hours": "",
+  "license": "Louisiana License 880934",
+  "cta": {
+    "label": "Schedule a Consultation",
+    "href": "/contact-us/#consultation"
+  },
+  "houzz": {
+    "url": "https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927",
+    "rating": "4.9",
+    "count": 26,
+    "award": "Best of Houzz winner for Design and Service",
+    "awardShort": "Best of Houzz winner"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/savoieconstruction",
+    "houzz": "https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927"
+  },
+  "towns": [
+    "Slidell",
+    "Mandeville",
+    "Covington",
+    "New Orleans",
+    "The Southshore",
+    "Eden Isle",
+    "Lacombe",
+    "Pearl River"
+  ],
+  "gtm": "GTM-N8M9BH",
+  "team": {
+    "carolLastName": ""
+  },
+  "nav": [
+    {
+      "label": "Services",
+      "href": "/construction-services/",
+      "children": [
+        {
+          "label": "Custom Homes",
+          "href": "/construction-services/new-construction/"
+        },
+        {
+          "label": "Renovations",
+          "href": "/construction-services/renovations-repairs/"
+        },
+        {
+          "label": "Design/Build",
+          "href": "/construction-services/design-build/"
+        },
+        {
+          "label": "Outdoor Living",
+          "href": "/construction-services/outdoor-spaces/"
+        },
+        {
+          "label": "Commercial",
+          "href": "/construction-services/commercial-construction/"
+        }
+      ]
+    },
+    {
+      "label": "Portfolio",
+      "href": "/gallery/"
+    },
+    {
+      "label": "Our Story",
+      "href": "/about-us/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact-us/"
+    }
+  ]
+}

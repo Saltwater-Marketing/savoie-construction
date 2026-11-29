@@ -1,0 +1,63 @@
+---
+layout: base.njk
+permalink: /construction-services/renovations-repairs/
+title: "Home Renovations in Slidell, LA | Savoie Construction"
+description: "Kitchens, baths and whole-home renovations on the Northshore and in New Orleans, run by second-generation builder Ross Savoie. Building since 1975."
+crumbs: "Renovations"
+hero:
+  src: src/images/portfolio/kitchens/white-shaker-kitchen-waterfall-quartz-island.jpg
+  alt: "White shaker kitchen with a waterfall quartz island, brass lantern pendants and a plaster hood"
+  h1: "Home Renovations in Slidell &amp; the Northshore"
+  jump: { label: "See Our Renovations", href: "#work" }
+  pos: "--pos-y:55%;--pos-y-sm:55%"
+lede:
+  line: "The house you love, made to fit the way you live now"
+  sub: "Ross runs a renovation the way he builds a new home, with the plan and the price settled before work begins and a finish you'll be proud to show your friends."
+---
+{%- set kit = portfolio | inCat("kitchens") | landscape -%}
+{%- set bath = portfolio | inCat("baths") | landscape -%}
+{%- set closing = { src: "approved-home/img/closing_bath.webp", alt: "Primary bath with a freestanding tub, chandelier and stone accent wall", h2: "Let's talk about your renovation", p: "Tell us which room you want to change and what you'd love it to become." } -%}
+{%- set quote = { text: "For a major kitchen and bathroom renovation, it was surprisingly stress-free and was finished before the estimated completion date.", who: "Melissa Benson" } -%}
+{%- set row = { eyebrow: "Portfolio", h2: "Kitchens and baths", link: "/gallery/#kitchens", linkLabel: "See every kitchen and bath", photos: [kit[0], bath[0], kit[1], bath[1], kit[2]] } -%}
+{% include "page-hero.njk" %}
+
+<section class="section tight-top">
+  <div class="wrap">
+    <div class="head-c">
+      <p class="eyebrow">What we renovate</p>
+      <h2>From one room to the whole house</h2>
+    </div>
+    <div class="cols-3">
+      <ul class="points">
+        <li><h3>Kitchens</h3><p>New cabinets, countertops, backsplashes and appliances, planned around how you cook and gather.</p></li>
+      </ul>
+      <ul class="points">
+        <li><h3>Baths</h3><p>Showers, tubs, tile and vanities for primary suites and guest baths.</p></li>
+      </ul>
+      <ul class="points">
+        <li><h3>Additions and whole home remodels</h3><p>More room for a growing family, or a full update for the house you've lived in for years.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% include "quote.njk" %}
+
+{% include "photo-row.njk" %}
+
+<section class="section promise">
+  <div class="wrap split flip">
+    <div class="split-text">
+      <p class="eyebrow">Storm and drywall repair</p>
+      <h2>Here to help you put your home back together</h2>
+      <p class="lead">After Hurricane Katrina, Savoie Construction helped hundreds of families on both sides of Lake Pontchartrain repair and rebuild their homes.</p>
+      <p>We repair storm and water damage, and we remove problem drywall, taking walls back to the studs and rebuilding them with care for your home and your belongings.</p>
+      <ul class="needs">
+        <li><p class="rq">&ldquo;We chose Savoie Construction because they were the most forthcoming and honest about the scope of work required for a successful result.&rdquo;</p><p class="rw">Elaine Rivera, repair and renovation</p></li>
+      </ul>
+    </div>
+    <div class="frame">{% img bath[2].src, bath[2].alt, { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
+  </div>
+</section>
+
+{% include "closing.njk" %}

@@ -1,0 +1,150 @@
+---
+layout: base.njk
+permalink: /
+title: "Custom Home Builder in Slidell, LA | Savoie Construction"
+description: "Custom homes and renovations across the Northshore and New Orleans, built by second-generation builder Ross Savoie. A trusted name since 1975."
+hero:
+  src: approved-home/img/hero.webp
+closing:
+  src: approved-home/img/closing_bath.webp
+  alt: "Primary bath with a freestanding tub, chandelier and stone accent wall"
+schema:
+  "@context": "https://schema.org"
+  "@type": "GeneralContractor"
+  "@id": "https://savoieconstruction.com/#business"
+  name: "Savoie Construction"
+  slogan: "A Trusted Name Since 1975"
+  url: "https://savoieconstruction.com/"
+  telephone: "+1-985-643-9546"
+  email: "ross@savoieconstruction.com"
+  foundingDate: "1975"
+  logo: "https://savoieconstruction.com/img/savoie-construction-logo.png"
+  image: "https://savoieconstruction.com/img/custom-home-white-two-story-black-roof-1200.jpeg"
+  address:
+    "@type": "PostalAddress"
+    streetAddress: "3735 Pontchartrain Dr."
+    addressLocality: "Slidell"
+    addressRegion: "LA"
+    postalCode: "70458"
+    addressCountry: "US"
+  areaServed: ["Slidell, LA", "Mandeville, LA", "Covington, LA", "New Orleans, LA", "Eden Isle, LA", "Lacombe, LA", "Pearl River, LA"]
+  sameAs:
+    - "https://www.facebook.com/savoieconstruction"
+    - "https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927"
+---
+{%- from "icons.njk" import stars -%}
+  <section class="hero">
+    <div class="hero-photo">
+      {% img "approved-home/img/hero.webp", "Two-story white custom home with black roof and arched entry on a wide lawn", { widths: [600, 750, 1200, 1600, 2000], sizes: "100vw", priority: true } %}
+    </div>
+    <div class="hero-text">
+      <div class="wrap">
+        <h1>Custom Homes &amp; Renovations on the Northshore</h1>
+        <a class="btn btn-ghost" href="#work">See Our Work</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro hero-quote">
+    <div class="wrap">
+      <span class="mark" aria-hidden="true">&ldquo;</span>
+      <blockquote>When we were asking around about builder recommendations, the Savoie name kept coming up time and time again. A year after moving into our new home, we now know why.</blockquote>
+      <p class="who">Ben Beaudoin, Houzz review</p>
+      <a class="textlink" href="{{ site.houzz.url }}" target="_blank" rel="noopener">Read all {{ site.houzz.count }} reviews on Houzz</a>
+    </div>
+  </section>
+
+  <section class="section promise">
+    <div class="wrap split">
+      <div class="split-text">
+        <p class="eyebrow">The Savoie experience</p>
+        <h2>The home you've pictured, built with the care you'd give it yourself</h2>
+        <p class="lead">For two generations, Northshore families have trusted Savoie Construction with the homes they've imagined for years. Ross Savoie leads every one himself, from the first plan to the final walkthrough.</p>
+        <ul class="needs">
+          <li><h3>Every detail, done your way</h3><p class="rq">&ldquo;Ross is as particular about details as we are.&rdquo;</p><p class="rw">Melissa Benson</p></li>
+          <li><h3>Moved in on your timeline</h3><p class="rq">&ldquo;I gave [Ross] a pretty strict deadline for completion and he beat it by a couple weeks.&rdquo;</p><p class="rw">Jonathan Hardy</p></li>
+          <li><h3>A builder you can trust completely</h3><p class="rq">&ldquo;If I had to describe Savoie Construction in one word it would be TRUSTWORTHY.&rdquo;</p><p class="rw">Marlene Ertel</p></li>
+        </ul>
+      </div>
+      <div class="frame promise-photo">{% img "approved-home/img/benefits.webp", "Kitchen with wood cabinets, a long island with bar stools and a breakfast area", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
+    </div>
+  </section>
+
+  <section class="proof" aria-label="Recognition on Houzz">
+    <div class="wrap proof-row">
+      <a class="hz-logo" href="{{ site.houzz.url }}" target="_blank" rel="noopener"><img src="/img/houzz-logo-white.png" alt="Houzz" width="400" height="91" loading="lazy"></a>
+      <div class="proof-item"><strong>Best of Houzz winner</strong><span>For both design and service</span></div>
+      <a class="rating" href="{{ site.houzz.url }}" target="_blank" rel="noopener"><span class="big">{{ site.houzz.rating }}</span><span><span class="stars big-stars">{{ stars(5) }}</span><span class="rcount">From {{ site.houzz.count }} Houzz reviews</span></span></a>
+    </div>
+  </section>
+
+  <section class="section work" id="work">
+    <div class="wrap work-head">
+      <div>
+        <p class="eyebrow">Portfolio</p>
+        <h2>Our work</h2>
+      </div>
+      <a class="textlink" href="/gallery/">See the full portfolio</a>
+    </div>
+    <div class="mosaic wide">
+      <figure class="big"><a href="/gallery/#exteriors">{% img "approved-home/img/p_exterior.webp", "Raised coastal home with wraparound porches and a stone-edged pool", { widths: [600, 900, 1200, 1800], sizes: "(max-width: 900px) 100vw, 50vw" } %}</a><figcaption>Exteriors</figcaption></figure>
+      <figure><a href="/gallery/#kitchens">{% img "approved-home/img/p_kitchen.webp", "Kitchen with natural wood cabinets and a green island", { widths: [400, 800, 1200], sizes: "(max-width: 900px) 50vw, 25vw" } %}</a><figcaption>Kitchens</figcaption></figure>
+      <figure><a href="/gallery/#baths">{% img "approved-home/img/p_bath.webp", "Walk-in shower with blue marble-look tile and a built-in niche", { widths: [400, 800, 1200], sizes: "(max-width: 900px) 50vw, 25vw" } %}</a><figcaption>Baths</figcaption></figure>
+      <figure><a href="/gallery/#living">{% img "approved-home/img/p_living.webp", "Primary bedroom with large windows looking out to the water", { widths: [400, 800, 1200], sizes: "(max-width: 900px) 50vw, 25vw" } %}</a><figcaption>Living spaces</figcaption></figure>
+      <figure><a href="/gallery/#outdoor">{% img "approved-home/img/p_boathouse.webp", "Covered boathouse and dock on the water", { widths: [400, 800, 1200], sizes: "(max-width: 900px) 50vw, 25vw" } %}</a><figcaption>Outdoor living</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section featured">
+    <div class="wrap">
+      <div class="feat-head">
+        <div>
+          <p class="eyebrow">Featured home</p>
+          <h2><span class="placeholder">[Featured home name or location]</span></h2>
+        </div>
+        <p class="feat-intro"><span class="placeholder">[Two or three sentences about this home: what the owners wanted, what made it special to build, and one detail Ross is proud of. To be written by the SWM Team.]</span></p>
+      </div>
+      <div class="feat-grid">
+        <figure class="f1">{% img "approved-home/img/f_ext.webp", "White custom home and guest house with a covered outdoor living area", { widths: [600, 1000, 1600], sizes: "(max-width: 900px) 100vw, 66vw" } %}</figure>
+        <figure class="f2">{% img "approved-home/img/f_great.webp", "Great room with a marble waterfall island, coffered ceiling and fireplace", { widths: [400, 800, 1200], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
+        <figure class="f3">{% img "approved-home/img/f_bath.webp", "Primary bath with a freestanding tub and stone accent wall", { widths: [400, 700, 1000], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
+        <figure class="f4">{% img "approved-home/img/f_sit.webp", "Sitting room with paneled walls and an arched window", { widths: [400, 700, 1000], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
+        <figure class="f5">{% img "approved-home/img/f_far.webp", "The home set back on a long lawn framed by trees", { widths: [400, 700, 1000], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services" id="services">
+    <div class="wrap">
+      <div class="services-head">
+        <p class="eyebrow">What we build</p>
+        <h2>New homes, renovations and everything in between</h2>
+      </div>
+      <div class="tiles">
+        <a class="tile" href="/construction-services/new-construction/">{% img "approved-home/img/newhomes.webp", "White two-story custom home with a wide driveway", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 590px" } %}<span class="tile-text"><strong>Custom homes</strong><span>Your lot and your plans, from foundation to final finishes.</span></span></a>
+        <a class="tile" href="/construction-services/renovations-repairs/">{% img "approved-home/img/reno.webp", "White kitchen with a long island and pendant lights", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 590px" } %}<span class="tile-text"><strong>Renovations</strong><span>Kitchens, baths, additions and whole-home remodels.</span></span></a>
+        <a class="tile" href="/construction-services/design-build/">{% img "approved-home/img/legacy.webp", "Acadian-style custom home with a front porch and arched windows", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 590px" } %}<span class="tile-text"><strong>Design and build</strong><span>House plans, site planning and construction under one roof.</span></span></a>
+        <a class="tile" href="/construction-services/outdoor-spaces/">{% img "approved-home/img/p_pool.webp", "Stone-edged pool on a waterfront lawn", { widths: [600, 1000], sizes: "(max-width: 900px) 100vw, 590px" } %}<span class="tile-text"><strong>Outdoor living</strong><span>Pools, pool houses, outdoor kitchens and porches.</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section legacy" id="story">
+    <div class="wrap split">
+      <div class="split-text">
+        <p class="eyebrow">Our family</p>
+        <h2>Two generations, one standard</h2>
+        <p>Alvin Savoie started Savoie Construction in Slidell in 1975 and built homes, and a name people trusted, across the Northshore until his passing in 2005.</p>
+        <p>His son Ross joined the company part-time right out of high school and spent years learning the trade under his father. In 2005, Ross took over.</p>
+        <p>Today Ross leads every Savoie project, with Carol {% if site.team.carolLastName %}{{ site.team.carolLastName }}{% else %}<span class="placeholder">[LAST NAME]</span>{% endif %} managing the office and Amanda Savoie handling sales, marketing and real estate.</p>
+        <a class="textlink" href="/about-us/">Read our story</a>
+      </div>
+      <div class="frame portrait"><div class="portrait-slot"><span>[Photo of Ross Savoie]</span></div></div>
+    </div>
+  </section>
+
+{% include "process.njk" %}
+
+{% include "visit.njk" %}
+
+{% include "closing.njk" %}
