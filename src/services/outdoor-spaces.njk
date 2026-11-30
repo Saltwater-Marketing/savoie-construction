@@ -17,9 +17,12 @@ lede:
 {%- set out = portfolio | inCat("outdoor") | landscape -%}
 {%- set closing = { src: "approved-home/img/p_boathouse.webp", alt: "Covered boathouse and dock on the water", h2: "Let's talk about your backyard", p: "Tell us how you'd like to spend time outside, and what you've got to work with." } -%}
 {%- set row = { eyebrow: "Portfolio", h2: "Outdoor spaces we've built", link: "/gallery/#outdoor", linkLabel: "See every outdoor space", photos: [out[8], out[6], out[3], out[7], out[9]] } -%}
+{%- set quote = { text: "They take pride not only in the large scale critical components of a new home, but also all of the little things important to a homeowner.", who: "Ben Beaudoin" } -%}
 {% include "page-hero.njk" %}
 
-<section class="section promise tight-top">
+{% include "quote.njk" %}
+
+<section class="section promise">
   <div class="wrap split">
     <div class="split-text">
       <p class="eyebrow">What we build outside</p>

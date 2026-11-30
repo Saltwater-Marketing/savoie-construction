@@ -18,9 +18,12 @@ closing:
   h2: "Let's talk about your project"
   p: "Tell us about the building, the site and your timeline."
 ---
+{%- set quote = { text: "Excellent workmanship. Dependable. I have used on large and small jobs; all of which were very well done.", who: "Greg Tatum" } -%}
 {% include "page-hero.njk" %}
 
-<section class="section promise tight-top">
+{% include "quote.njk" %}
+
+<section class="section promise">
   <div class="wrap">
     <div class="head-c">
       <p class="eyebrow">What we've built</p>
