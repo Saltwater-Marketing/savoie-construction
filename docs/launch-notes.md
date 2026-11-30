@@ -102,5 +102,23 @@ SEO reads 69 only because preview pages are noindex; it becomes 100 on the live 
   - TXT `@` → `v=spf1 +a +mx +ip4:144.208.108.29 +ip4:144.208.108.226 +include:spf.protection.outlook.com -all`
   - TXT `@` → `MS=ms67256491`
   - TXT `@` → `MS=ms60141949`
-- Website records today: A `@` → 144.208.108.226 (old host), `www` → same server.
+- Website records today: A `@` → 144.208.108.226 (old host), `www` → CNAME to `@`. Google indexes the non-www version (www and http 301 to https://savoieconstruction.com/), so non-www stays primary.
+
+### Full DNS scan (Nov 30, 2026, public lookups of about 100 common names)
+
+Carry over to GoDaddy:
+- MX `@` → `savoieconstruction-com.mail.protection.outlook.com`, priority 0
+- TXT `@` → `MS=ms67256491` and TXT `@` → `MS=ms60141949` (Microsoft 365 domain verification)
+- CNAME `autodiscover` → `autodiscover.outlook.com` (Outlook setup on phones and new computers; missing from the first list)
+- TXT `@` SPF, simplified: `v=spf1 include:spf.protection.outlook.com -all` (the old one also allowed the old server's IPs; they stop sending mail once the old host is gone. Netlify Forms emails come from Netlify, not from this domain.)
+
+New for Netlify (add savoieconstruction.com in Netlify Domain management first, as the primary domain):
+- A `@` → `75.2.60.5`
+- CNAME `www` → `savoie-construction.netlify.app`
+
+Leave behind (old host leftovers, nothing uses them after the move): `webmail`, `ftp`, `cpanel`, `whm`, `webdisk`, `cpcalendars`, `cpcontacts`, `autoconfig` (all A → 144.208.108.226); SRV `_autodiscover._tcp` → cpanelemaildiscovery.cpanel.net (can confuse Outlook if kept); SRV and TXT `_caldav._tcp` and `_carddav._tcp`; TXT `_acme-challenge` (old SSL); CNAMEs `mail`, `calendar`, `docs`, `sites` → ghs.google.com (old Google custom addresses; email is Microsoft 365, so they go nowhere today).
+
+Not set today, optional later: DKIM for Microsoft 365 (CNAMEs `selector1._domainkey` and `selector2._domainkey`, values from the Microsoft 365 Defender portal) and a DMARC record. These help mail land in inboxes; not needed for the move.
+
+A public scan can only find names it guesses. Before switching, export the zone from the PeoplesHost cPanel (Zone Editor) to confirm nothing else is there.
 - Placeholders are launch-safe: the Featured home section stays hidden until `featuredHome.title` and `featuredHome.intro` are filled in `src/_data/site.json`; Carol shows as "Carol" until `team.carolLastName` is set.
