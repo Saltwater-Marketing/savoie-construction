@@ -607,7 +607,7 @@ nav.main .mega a.textlink:hover{border-color:var(--copper)}
 
 /* blog */
 .post-wrap{max-width:780px}
-.post-wide{max-width:1200px;margin:40px auto}
+.post-wide{max-width:780px;margin:36px auto}
 .post .post-lede{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,34px);line-height:1.25;margin:0 0 12px;color:var(--bronze)}
 .post .post-meta{font-family:var(--head);font-weight:500;font-size:16px;color:var(--copper-dark);margin:0 0 32px}
 .post p{font-size:19px;line-height:1.7}
