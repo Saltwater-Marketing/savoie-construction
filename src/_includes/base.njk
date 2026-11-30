@@ -12,6 +12,9 @@
 {%- if not indexable %}
 <meta name="robots" content="noindex">
 {%- endif %}
+{%- if site.googleSiteVerification %}
+<meta name="google-site-verification" content="{{ site.googleSiteVerification }}">
+{%- endif %}
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 {%- if page.url.startsWith("/blog/") %}
 <link rel="alternate" type="application/rss+xml" title="Savoie Construction: Featured Projects" href="/blog/rss.xml">
