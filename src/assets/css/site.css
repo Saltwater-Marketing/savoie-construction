@@ -94,6 +94,10 @@ nav.main a:hover{border-color:var(--copper)}
 .promise .frame{height:100%;min-height:520px}
 .promise .frame img{height:100%;aspect-ratio:auto;object-fit:cover;object-position:60% 50%}
 .frame.tall img{aspect-ratio:4/5}
+.promise .frame.stack{display:grid;grid-template-rows:1fr 1fr;gap:14px}
+.promise .frame.stack .ph{position:relative;z-index:1;overflow:hidden;min-height:0}
+.promise .frame.stack picture{display:block;height:100%}
+.promise .frame.stack img{object-position:50% 50%}
 .result{font-family:var(--head);font-size:21px;line-height:1.4;margin:0;color:var(--bronze)}
 .ico{width:52px;height:52px;border-radius:50%;background:var(--copper);display:flex;align-items:center;justify-content:center}
 .ico svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -230,6 +234,7 @@ footer a:hover{color:var(--copper-dark)}
   .frame.tall img{aspect-ratio:3/2}
   .promise .frame{min-height:0;height:auto}
   .promise .frame img{aspect-ratio:3/2;height:auto}
+  .promise .frame.stack{grid-template-rows:auto auto;gap:10px}
   .visit .grid{grid-template-columns:1fr;gap:36px}
   .map{min-height:320px}
   .steps::before{display:none}

@@ -9,9 +9,9 @@ Home, Services overview, Custom Homes, Renovations, Design/Build, Outdoor Living
 ## Open items (placeholders on the site until answered)
 
 1. ~~Office hours~~: done (Mon to Fri, 8:30 a.m. to 5 p.m., from Andre Nov 29).
-2. **Carol's last name:** `[LAST NAME]` on Home and Our Story. Set `team.carolLastName` in `src/_data/site.json`.
+2. ~~Carol's last name~~: done (D'Acourt, Nov 30).
 3. ~~Ross's photo~~: done (Nov 30), on Home and Our Story.
-4. **Featured home copy:** name or location plus two or three sentences (Home, Featured home section). To be written by the SWM Team.
+4. **Featured home copy:** hidden until filled. The team wants to feature the Thompson project (Nov 30); details and its photos to come. Use the street or area, never the homeowner name, on the site.
 5. **Service FAQs:** four to six real questions per service page from Ross. The FAQ sections are left out entirely until then (never invented); add them as an accordion with FAQPage schema.
 6. **High-res logo:** the current logo is a 224 by 112 PNG and looks soft on sharp screens. Ask for a vector or a large PNG (copper lantern, dark bronze type per the Site Plan).
 7. **Search Console access:** needed to confirm no traffic-earning page is lost before the redirects go live, and to check the home H1 against current search terms.
