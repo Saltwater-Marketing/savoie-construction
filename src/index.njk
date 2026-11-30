@@ -89,14 +89,15 @@ schema:
     </div>
   </section>
 
+{%- if site.featuredHome.title and site.featuredHome.intro %}
   <section class="section featured">
     <div class="wrap">
       <div class="feat-head">
         <div>
           <p class="eyebrow">Featured home</p>
-          <h2><span class="placeholder">[Featured home name or location]</span></h2>
+          <h2>{{ site.featuredHome.title }}</h2>
         </div>
-        <p class="feat-intro"><span class="placeholder">[Two or three sentences about this home: what the owners wanted, what made it special to build, and one detail we're proud of. To be written by the SWM Team.]</span></p>
+        <p class="feat-intro">{{ site.featuredHome.intro }}</p>
       </div>
       <div class="feat-grid">
         <figure class="f1">{% img "approved-home/img/f_ext.webp", "White custom home and guest house with a covered outdoor living area", { widths: [600, 1000, 1600], sizes: "(max-width: 900px) 100vw, 66vw" } %}</figure>
@@ -107,6 +108,7 @@ schema:
       </div>
     </div>
   </section>
+  {%- endif %}
 
   <section class="section services" id="services">
     <div class="wrap">
@@ -130,7 +132,7 @@ schema:
         <h2>Two generations, one standard</h2>
         <p>Alvin Savoie started Savoie Construction in Slidell in 1975 and built homes, and a name people trusted, across metro New Orleans until his passing in 2005.</p>
         <p>His son Ross joined the company part-time right out of high school and spent years learning the trade under his father. In 2005, Ross took over.</p>
-        <p>Today Ross leads the company as its second-generation owner, with Carol {% if site.team.carolLastName %}{{ site.team.carolLastName }}{% else %}<span class="placeholder">[LAST NAME]</span>{% endif %} managing the office and Amanda Savoie handling sales, marketing and real estate.</p>
+        <p>Today Ross leads the company as its second-generation owner, with Carol{% if site.team.carolLastName %} {{ site.team.carolLastName }}{% endif %} managing the office and Amanda Savoie handling sales, marketing and real estate.</p>
         <a class="textlink" href="/about-us/">Read our story</a>
       </div>
       <div class="frame tall portrait">{% img "src/images/team/ross-savoie.jpg", "Ross Savoie, second generation owner of Savoie Construction, on a job site", { widths: [500, 800, 1066], sizes: "(max-width: 900px) 100vw, 480px", cls: "ross-photo" } %}</div>

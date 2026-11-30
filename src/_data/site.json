@@ -80,5 +80,9 @@
     "Jefferson Parish",
     "St. Tammany Parish",
     "Washington Parish"
-  ]
+  ],
+  "featuredHome": {
+    "title": "",
+    "intro": ""
+  }
 }

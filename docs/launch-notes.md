@@ -93,3 +93,14 @@ Inventory from WordPress itself (wp-json), the old sitemaps and a Google site se
 | Custom Homes | 100 | 100 | 100 | 100 | 69 (noindex on preview) |
 
 SEO reads 69 only because preview pages are noindex; it becomes 100 on the live domain. Run PageSpeed Insights again on the live domain after launch.
+
+## Launch: DNS (checked Nov 30, 2026)
+
+- Registrar: GoDaddy (expires Oct 29, 2028). Nameservers: ns1/ns2.hltsrv1.peopleshostdedicated.com (the old WordPress host, PeoplesHost). DNS must move off PeoplesHost before that hosting is cancelled, or the domain and email go dark.
+- Email is Microsoft 365. Records to carry over exactly:
+  - MX `@` → `savoieconstruction-com.mail.protection.outlook.com` (priority 0)
+  - TXT `@` → `v=spf1 +a +mx +ip4:144.208.108.29 +ip4:144.208.108.226 +include:spf.protection.outlook.com -all`
+  - TXT `@` → `MS=ms67256491`
+  - TXT `@` → `MS=ms60141949`
+- Website records today: A `@` → 144.208.108.226 (old host), `www` → same server.
+- Placeholders are launch-safe: the Featured home section stays hidden until `featuredHome.title` and `featuredHome.intro` are filled in `src/_data/site.json`; Carol shows as "Carol" until `team.carolLastName` is set.
