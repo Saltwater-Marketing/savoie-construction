@@ -64,11 +64,11 @@ Search Console was not available during the build, so clicks and appearances are
 - `npm run check` (SWM site check): zero failures.
 - Screenshots of every page at 390px, 1280px and 1366 by 650: no horizontal scroll, no broken images, header button visible on phones.
 - Home page compared with the approved source at phone and desktop width: same layout and page height (within 2px).
-- Lighthouse on a local compressed server:
+- Lighthouse on the Netlify preview (savoie-construction.netlify.app), Nov 30:
 
 | Page | Phone | Desktop | Accessibility | Best Practices | SEO |
 |---|---|---|---|---|---|
-| Home | 96 | 100 | 100 | 100 | 69 (noindex on preview) |
+| Home | 99 | 100 | 100 | 100 | 69 (noindex on preview) |
 | Custom Homes | 100 | 100 | 100 | 100 | 69 (noindex on preview) |
 
-SEO reads 69 only because preview pages are noindex; it becomes 100 on the live domain. Home phone is 96 because the approved layout puts several portfolio photos within the first two phone screens, so they load alongside the banner. Re-run PageSpeed on the netlify.app preview; if it stays under 99, the fix is a layout decision for Andre, not a code change.
+SEO reads 69 only because preview pages are noindex; it becomes 100 on the live domain. Run PageSpeed Insights again on the live domain after launch.
