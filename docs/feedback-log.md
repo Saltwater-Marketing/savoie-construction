@@ -21,3 +21,4 @@
 | Nov 29, 2026 | "We also build..." line looks lost | Replaced with an Outdoor living and pool houses service row; commercial stays in menu and footer | missed rule |
 | Nov 29, 2026 | Dead space beside the review quotes | Experience photo stretches to the full text column | missed rule |
 | Nov 29, 2026 | Approved holistic changes | Services as 2x2 photo tiles; portfolio moved up and widened; featured home section (placeholder copy); Ross portrait slot replaces a fourth exterior; closing band now an interior; serif headlines (Cormorant Garamond) | rule gap |
+| Nov 30, 2026 | Home base is Slidell, otherwise say metro New Orleans; they build across the whole metro area and people recognize it | "Northshore" replaced sitewide: home H1 now "Custom Homes & Renovations in Metro New Orleans", service and gallery H1s say "in/Across Metro New Orleans", meta descriptions and story copy say metro New Orleans; Slidell kept as the home base in titles and copy | rule gap |
