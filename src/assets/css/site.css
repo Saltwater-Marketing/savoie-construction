@@ -558,43 +558,27 @@ nav.main .mega a.textlink:hover{border-color:var(--copper)}
 .lede:has(+ .review-band) .divider{display:none}
 .lede:has(+ .review-band) .sub{margin-bottom:0}
 
-/* Where we build: map of metro New Orleans */
+/* Where we build: parish map of metro New Orleans (U.S. Census boundaries) */
 .areas{border-top:1px solid var(--line)}
-.areas-grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center}
+.areas-grid{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:center}
 .areas .lead{font-size:19px;margin-bottom:26px}
-.town-list{list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
-.town-list li{font-family:var(--head);font-weight:500;font-size:19px;padding:11px 0 11px 22px;border-bottom:1px solid var(--line);position:relative}
-.town-list li::before{content:"";position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--copper)}
-.town-list li.is-home{grid-column:span 2;display:flex;align-items:baseline;gap:12px;font-size:22px}
-.town-list li.is-home::before{width:12px;height:12px;margin-top:-6px;box-shadow:0 0 0 4px #fff,0 0 0 5.5px var(--copper)}
-.town-list li.is-home strong{font-weight:500}
-.town-list li.is-home span{font-family:var(--body);font-weight:400;font-size:16px;color:var(--copper-dark)}
+.parish-list{list-style:none;margin:0 0 26px;padding:0}
+.parish-list li{font-family:var(--head);font-weight:500;font-size:20px;padding:13px 0 13px 30px;border-bottom:1px solid var(--line);position:relative}
+.parish-list li:first-child{border-top:1px solid var(--line)}
+.parish-list li::before{content:"";position:absolute;left:0;top:50%;width:16px;height:16px;margin-top:-8px;background:#E3C3AA;border:1.5px solid var(--copper)}
 .areas-note{font-size:17px;margin:0}
 .areas-note a{color:var(--copper-dark);font-weight:600}
-.map-wrap{position:relative;border:1.5px solid var(--copper);padding:20px;background:#fff}
+.map-wrap{position:relative;border:1.5px solid var(--copper);padding:0;background:#fff;width:100%;max-width:600px;justify-self:end}
 .map-wrap::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--line);z-index:-1}
 .area-map{display:block;width:100%;height:auto}
-.area-map .lake{fill:#EFE4DC;stroke:var(--copper);stroke-width:1.5}
-.area-map .lake-label{font-family:var(--serif);font-style:italic;font-weight:500;font-size:26px;fill:var(--copper-dark);letter-spacing:.02em}
-.area-map .region{font-family:var(--head);font-size:15px;letter-spacing:.14em;text-transform:uppercase;fill:var(--bronze)}
-.area-map .town circle{fill:var(--copper);stroke:#fff;stroke-width:2.5}
-.area-map .town text{font-family:var(--head);font-weight:500;font-size:19px;fill:var(--bronze)}
-.area-map .home circle{fill:var(--copper)}
-.area-map .home .ring{fill:none;stroke:var(--copper);stroke-width:1.5;opacity:.6}
-.area-map .home text{font-family:var(--serif);font-weight:600;font-size:28px;fill:var(--bronze)}
-.area-map .home .hb{font-family:var(--head);font-weight:500;font-size:15px;letter-spacing:.12em;text-transform:uppercase;fill:var(--copper-dark)}
+.area-map .water{fill:#E6E9E9}
+.area-map .water-body{fill:#E6E9E9;stroke:#E6E9E9;stroke-width:.8}
+.area-map .land{fill:#FFFFFF;stroke:#E3D7CD;stroke-width:.8;stroke-linejoin:round}
+.area-map .parish{fill:#E3C3AA;stroke:var(--copper);stroke-width:1.4;stroke-linejoin:round}
+.area-map .parish-label{font-family:var(--head);font-weight:500;font-size:17px;letter-spacing:.14em;text-transform:uppercase;fill:var(--bronze)}
 @media (max-width:900px){
   .areas-grid{grid-template-columns:1fr;gap:40px}
-  .map-wrap{padding:12px}
+  .map-wrap{margin:0 auto}
   .map-wrap::before{inset:10px -10px -10px 10px}
+  .area-map .parish-label{font-size:20px}
 }
-.area-map .river{fill:none;stroke:#E2CFC1;stroke-width:9;stroke-linecap:round}
-.area-map .bridge{stroke:var(--copper);stroke-width:2;stroke-dasharray:5 5;opacity:.8}
-.area-map .bridge-label{font-family:var(--head);font-size:13px;letter-spacing:.14em;text-transform:uppercase;fill:var(--copper-dark)}
-.area-map .river-label{font-size:12px;fill:var(--copper-dark)}
-.area-map .town text{font-size:22px}
-.area-map .town circle{stroke-width:3}
-.area-map .home text{font-size:32px}
-.area-map .home .hb{font-size:15px}
-.area-map .lake-label{font-size:28px}
-.area-map .lake-label{font-size:24px}

@@ -31,16 +31,6 @@
     "facebook": "https://www.facebook.com/savoieconstruction",
     "houzz": "https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927"
   },
-  "towns": [
-    "Slidell",
-    "Mandeville",
-    "Covington",
-    "New Orleans",
-    "The Southshore",
-    "Eden Isle",
-    "Lacombe",
-    "Pearl River"
-  ],
   "gtm": "GTM-N8M9BH",
   "team": {
     "carolLastName": ""
@@ -84,5 +74,11 @@
       "label": "Contact",
       "href": "/contact-us/"
     }
+  ],
+  "parishes": [
+    "Orleans Parish",
+    "Jefferson Parish",
+    "St. Tammany Parish",
+    "Washington Parish"
   ]
 }
