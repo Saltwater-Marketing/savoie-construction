@@ -623,3 +623,8 @@ nav.main .mega a.textlink:hover{border-color:var(--copper)}
 .pc-title{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.4vw,42px);line-height:1.15;color:var(--bronze)}
 .pc-ex{font-size:19px}
 @media (max-width:900px){.post-pair,.post-card{grid-template-columns:1fr;gap:12px}.post-card{gap:20px}.post-wide{margin:28px auto}}
+/* simple dropdown (More) */
+nav.main .nav-item.has-drop{position:relative}
+.mega.drop{left:-24px;right:auto;top:100%;width:250px;padding:10px 0}
+nav.main .mega.drop a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px;color:var(--bronze);text-decoration:none;font-family:var(--head);font-weight:500;font-size:17px}
+nav.main .mega.drop a:hover,nav.main .mega.drop a:focus-visible{color:var(--copper-dark)}

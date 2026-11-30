@@ -28,14 +28,13 @@
     </div>
   </div>
   <div class="nav-item has-mega">
-    <a class="nav-link" href="/gallery/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/gallery/" or page.url.startsWith("/blog/") %} aria-current="page"{% endif %}>Portfolio{{ chev | safe }}</a>
+    <a class="nav-link" href="/gallery/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/gallery/"%} aria-current="page"{% endif %}>Portfolio{{ chev | safe }}</a>
     <div class="mega">
       <div class="wrap mega-inner">
         <div class="mega-intro">
           <p class="eyebrow">Our work</p>
           <p class="mega-title">Finished homes and renovations from across metro New Orleans and South Mississippi</p>
           <a class="textlink" href="/gallery/">See the full portfolio</a>
-          <a class="textlink mega-faq" href="{{ site.featuredHome.url }}">Featured project: {{ site.featuredHome.title }}</a>
         </div>
         <div class="mega-cards five">
           {%- for k in cats %}
@@ -46,14 +45,13 @@
     </div>
   </div>
   <div class="nav-item has-mega">
-    <a class="nav-link" href="/about-us/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/about-us/" or page.url == "/testimonials/" or page.url == "/faq/" %} aria-current="page"{% endif %}>Our Story{{ chev | safe }}</a>
+    <a class="nav-link" href="/about-us/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/about-us/" or page.url == "/testimonials/"%} aria-current="page"{% endif %}>Our Story{{ chev | safe }}</a>
     <div class="mega">
       <div class="wrap mega-inner">
         <div class="mega-intro">
           <p class="eyebrow">Our family</p>
           <p class="mega-title">A trusted name since 1975</p>
           <a class="textlink" href="/about-us/">Read our story</a>
-          <a class="textlink mega-faq" href="/faq/">Questions? Read our FAQ</a>
         </div>
         <div class="mega-cards three">
           <a class="mega-card" href="/about-us/"><span class="mc-img"><img data-src="{% imgUrl "src/images/team/ross-savoie-job-site.jpg", 480, "webp" %}" src="{{ blank }}" alt="" width="480" height="320" style="object-position:65% 30%"></span><span class="mc-label">Two generations{{ arrow | safe }}</span><span class="mc-sub">From Alvin Savoie in 1975 to his son Ross today.</span></a>
@@ -61,6 +59,13 @@
           <a class="mega-card" href="/testimonials/"><span class="mc-img mc-rating"><span class="mc-big">{{ site.houzz.rating }}</span><span class="stars">{{ stars(5) }}</span><span class="mc-note">{{ site.houzz.awardShort }}</span></span><span class="mc-label">Reviews{{ arrow | safe }}</span><span class="mc-sub">From {{ site.houzz.count }} homeowners on Houzz, word for word.</span></a>
         </div>
       </div>
+    </div>
+  </div>
+  <div class="nav-item has-mega has-drop">
+    <a class="nav-link" href="/blog/" aria-haspopup="true" aria-expanded="false"{% if page.url.startsWith("/blog/") or page.url == "/faq/" %} aria-current="page"{% endif %}>More{{ chev | safe }}</a>
+    <div class="mega drop">
+      <a href="/blog/">Featured Projects{{ arrow | safe }}</a>
+      <a href="/faq/">FAQ{{ arrow | safe }}</a>
     </div>
   </div>
   <div class="nav-item">
