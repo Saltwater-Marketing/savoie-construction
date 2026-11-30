@@ -14,3 +14,4 @@ Before any work in this repo, load the swm-website-page-standards and swm-site-l
 - Keep existing URLs; redirects per the Site Plan (check Search Console first). Old WordPress gallery page is infected; don't copy anything from it.
 - Photos: Drive "Savoie Construction" folder (Cutter Cove duplicates Munster). Never show homeowner/folder names.
 - Log every correction in docs/feedback-log.md. Run the SWM site check and page-standards self-review before sharing any preview.
+- Featured project and first blog post: "Luxury Goes to the Country", the lake home in Poplarville (Nov 30). Drive folder name stays internal; never name the homeowners. FAQ answers live in src/_data/faq.json and come only from facts the client gave.

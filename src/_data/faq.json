@@ -1,0 +1,65 @@
+[
+  {
+    "group": "Working with Savoie",
+    "items": [
+      {
+        "q": "Where do you build?",
+        "a": "We build across metro New Orleans, in Orleans, Jefferson, St. Tammany and Washington parishes, and in South Mississippi, in Hancock and Pearl River counties. That covers most homes within about an hour of our office in Slidell. Building somewhere else nearby? Call (985) 643-9546 and ask."
+      },
+      {
+        "q": "How long has Savoie Construction been building homes?",
+        "a": "Since 1975. Alvin Savoie founded the company in Slidell, and his son Ross took over as the second generation owner in 2005. Ross learned the trade on his father's job sites, and our team carries on the same standard of quality and service today."
+      },
+      {
+        "q": "Who will I work with?",
+        "a": "Ross Savoie, our owner, oversees every project. Carol D'Acourt runs our office and keeps the details moving, and Amanda Savoie, our realtor, handles sales and marketing and can help you find a lot. You'll know who to call at every step."
+      },
+      {
+        "q": "How do I get started?",
+        "a": "Schedule a consultation through our contact page or call (985) 643-9546. Our office is open Monday to Friday, 8:30 a.m. to 5 p.m. We'll sit down with you to talk through your lot, your plans, your budget and your timeline."
+      }
+    ]
+  },
+  {
+    "group": "Building a custom home",
+    "items": [
+      {
+        "q": "Can you build from my architect's plans?",
+        "a": "Yes. We build from your architect's drawings and work alongside them through construction. If something in the plan doesn't suit the lot, we'll suggest the changes that make it work before we start."
+      },
+      {
+        "q": "What if I don't have plans yet?",
+        "a": "Start from one of ours. We can walk you through homes we've built and help adapt a plan to your lot, your family and your budget. Design and build under one roof means one team from the first sketch to the final walkthrough."
+      },
+      {
+        "q": "Can you help me find a lot?",
+        "a": "Yes. Amanda Savoie, our realtor, helps clients find land that suits the home they have in mind, so the lot and the plan work together from the start."
+      },
+      {
+        "q": "How do you set the price?",
+        "a": "We settle the plans, the selections and a clear price with you before work begins. You'll know what you're building and what it costs before the first day on site."
+      },
+      {
+        "q": "Will I know what's happening during the build?",
+        "a": "Yes. We manage construction from site work to the final finishes and keep you updated along the way. When the home is finished, you walk it with us before you get the keys."
+      }
+    ]
+  },
+  {
+    "group": "Renovations and outdoor living",
+    "items": [
+      {
+        "q": "What kinds of renovations do you take on?",
+        "a": "Kitchens, baths, additions and whole home remodels, from one room to the whole house. We also repair storm and water damage. After Hurricane Katrina, we helped hundreds of families on both sides of Lake Pontchartrain repair and rebuild their homes."
+      },
+      {
+        "q": "Do you build porches, pool houses and outdoor kitchens?",
+        "a": "Yes. We build covered porches and patios, pool houses and cabanas, and outdoor kitchens, finished to match the main house and built with materials chosen for Gulf Coast sun, humidity and storms."
+      },
+      {
+        "q": "Do you build pools?",
+        "a": "We work with your pool builder on the patio, cabana and outdoor kitchen around the pool, and we can recommend a pool builder if you don't have one yet."
+      }
+    ]
+  }
+]

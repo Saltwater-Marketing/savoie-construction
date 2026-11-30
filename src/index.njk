@@ -97,17 +97,22 @@ schema:
     <div class="wrap">
       <div class="feat-head">
         <div>
-          <p class="eyebrow">Featured home</p>
+          <p class="eyebrow">Featured project</p>
           <h2>{{ site.featuredHome.title }}</h2>
         </div>
-        <p class="feat-intro">{{ site.featuredHome.intro }}</p>
+        <div>
+          <p class="feat-intro">{{ site.featuredHome.intro }}</p>
+          {%- if site.featuredHome.url %}
+          <a class="textlink feat-link" href="{{ site.featuredHome.url }}">Read the full story</a>
+          {%- endif %}
+        </div>
       </div>
       <div class="feat-grid">
-        <figure class="f1">{% img "approved-home/img/f_ext.webp", "White custom home and guest house with a covered outdoor living area", { widths: [600, 1000, 1600], sizes: "(max-width: 900px) 100vw, 66vw" } %}</figure>
-        <figure class="f2">{% img "approved-home/img/f_great.webp", "Great room with a marble waterfall island, coffered ceiling and fireplace", { widths: [400, 800, 1200], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
-        <figure class="f3">{% img "approved-home/img/f_bath.webp", "Primary bath with a freestanding tub and stone accent wall", { widths: [400, 700, 1000], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
-        <figure class="f4">{% img "approved-home/img/f_sit.webp", "Sitting room with paneled walls and an arched window", { widths: [400, 700, 1000], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
-        <figure class="f5">{% img "approved-home/img/f_far.webp", "The home set back on a long lawn framed by trees", { widths: [400, 700, 1000], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
+        <figure class="f1">{% img "src/images/portfolio/outdoor/covered-patio-cast-stone-pavers-lounge.jpg", "Covered patio with lounge seating and a fire table, cast stone pavers stepping out to the lawn and the lake", { widths: [600, 1000, 1600], sizes: "(max-width: 900px) 100vw, 66vw" } %}</figure>
+        <figure class="f2">{% img "src/images/portfolio/outdoor/view-between-square-porch-columns-paver.jpg", "The lake framed between the square columns of the covered back porch", { widths: [400, 800, 1200], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
+        <figure class="f3">{% img "src/images/portfolio/living/living-room-linear-fireplace-neutral-upholstered.jpg", "Great room with a fireplace and a wall of windows facing the lake", { widths: [400, 700, 1000], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
+        <figure class="f4">{% img "src/images/portfolio/kitchens/galley-view-quartzite-island-pro-range.jpg", "Kitchen with a quartzite island, a full-height quartzite backsplash and a professional range", { widths: [400, 700, 1000], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
+        <figure class="f5">{% img "src/images/portfolio/living/bedroom-carved-oak-bed-large-format.jpg", "Primary bedroom with wide windows looking out to the lake", { widths: [400, 700, 1000], sizes: "(max-width: 900px) 50vw, 33vw" } %}</figure>
       </div>
     </div>
   </section>
