@@ -13,8 +13,6 @@
       <p class="row">{{ mail() }}<a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
       <p class="row">{{ phone("#A85A2A") }}<a href="{{ site.phoneHref }}">{{ site.phone }}</a></p>
       <p style="margin-top:14px"><a class="textlink" href="{{ site.mapsUrl }}" target="_blank" rel="noopener">Get directions</a></p>
-      <p class="towns-title">Where we build</p>
-      <ul class="towns">{% for t in site.towns %}<li>{{ t }}</li>{% endfor %}</ul>
     </div>
   </div>
 </section>
