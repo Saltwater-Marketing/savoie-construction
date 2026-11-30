@@ -20,7 +20,9 @@ lede:
 {%- set row = { eyebrow: "Portfolio", h2: "Homes we've built", link: "/gallery/#exteriors", linkLabel: "See every exterior", photos: [ext[3], ext[1], ext[6], ext[7], ext[2]] } -%}
 {% include "page-hero.njk" %}
 
-<section class="section promise tight-top">
+{% include "quote.njk" %}
+
+<section class="section promise">
   <div class="wrap split">
     <div class="split-text">
       <p class="eyebrow">Building with Savoie</p>
@@ -35,8 +37,6 @@ lede:
     <div class="frame">{% img "src/images/portfolio/exteriors/one-story-house-board-batten-siding.jpg", "One story home with board and batten siding, whitewashed brick and cedar porch posts", { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
   </div>
 </section>
-
-{% include "quote.njk" %}
 
 {% include "photo-row.njk" %}
 

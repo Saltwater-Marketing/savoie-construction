@@ -1,8 +1,14 @@
-<section class="quote on-white">
-  <div class="wrap">
-    <span class="mark" aria-hidden="true">&ldquo;</span>
-    <blockquote>{{ quote.text | safe }}</blockquote>
-    <p class="who">{{ quote.who }}, Houzz review</p>
-    <a class="textlink" href="/testimonials/">Read more reviews</a>
+{%- from "icons.njk" import stars -%}
+<section class="review-band" aria-label="Homeowner review">
+  <div class="wrap rb-grid">
+    <figure class="rb-quote">
+      <div class="rb-stars" role="img" aria-label="{{ quote.rating or 5 }} out of 5 stars">{{ stars(quote.rating or 5) }}</div>
+      <blockquote><p>&ldquo;{{ quote.text | safe }}&rdquo;</p></blockquote>
+      <figcaption>{{ quote.who }}<span>Houzz review</span></figcaption>
+    </figure>
+    <div class="rb-proof">
+      <a class="rb-houzz" href="{{ site.houzz.url }}" target="_blank" rel="noopener"><img src="/img/houzz-logo-white.png" alt="Savoie Construction on Houzz" width="400" height="91" loading="lazy"><span class="rb-big">{{ site.houzz.rating }}</span><span class="stars">{{ stars(5) }}</span><span class="rb-note">{{ site.houzz.awardShort }} · {{ site.houzz.count }} reviews</span></a>
+      <a class="rb-more" href="/testimonials/">Read more reviews</a>
+    </div>
   </div>
 </section>

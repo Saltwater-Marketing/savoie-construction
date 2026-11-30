@@ -21,7 +21,9 @@ lede:
 {%- set row = { eyebrow: "Portfolio", h2: "Kitchens and baths", link: "/gallery/#kitchens", linkLabel: "See every kitchen and bath", photos: [kit[0], bath[0], kit[1], bath[1], kit[2]] } -%}
 {% include "page-hero.njk" %}
 
-<section class="section tight-top">
+{% include "quote.njk" %}
+
+<section class="section">
   <div class="wrap">
     <div class="head-c">
       <p class="eyebrow">What we renovate</p>
@@ -40,8 +42,6 @@ lede:
     </div>
   </div>
 </section>
-
-{% include "quote.njk" %}
 
 {% include "photo-row.njk" %}
 

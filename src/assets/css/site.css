@@ -526,3 +526,34 @@ nav.main .mega a.textlink:hover{border-color:var(--copper)}
 .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
 .menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* review band (interior pages): a homeowner quote on copper, beside the Houzz rating */
+.review-band{background:var(--copper);color:#fff;padding:72px 0}
+.rb-grid{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:center}
+.rb-quote{margin:0}
+.rb-stars{display:flex;gap:3px;margin-bottom:18px}
+.rb-stars svg,.rb-proof .stars svg{width:20px;height:20px;fill:#fff}
+.rb-quote blockquote{margin:0 0 20px}
+.rb-quote blockquote p{font-family:var(--serif);font-weight:500;font-size:clamp(28px,2.8vw,38px);line-height:1.28;margin:0}
+.rb-quote figcaption{font-family:var(--head);font-weight:500;font-size:19px}
+.rb-quote figcaption span{font-family:var(--body);font-weight:400;font-size:17px;margin-left:10px;padding-left:10px;border-left:1px solid rgba(255,255,255,.55)}
+.rb-proof{border-left:1px solid rgba(255,255,255,.45);padding-left:48px;display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+.rb-houzz{display:flex;flex-direction:column;align-items:flex-start;gap:8px;color:#fff;text-decoration:none}
+.rb-houzz img{width:150px;height:auto;margin-bottom:6px}
+.rb-big{font-family:var(--head);font-weight:500;font-size:60px;line-height:1}
+.rb-proof .stars{display:flex;gap:3px}
+.rb-note{font-size:17px}
+.rb-more{font-family:var(--head);font-weight:500;color:#fff;text-decoration:none;border-bottom:1.5px solid rgba(255,255,255,.6);padding-bottom:2px}
+.rb-more:hover{border-color:#fff}
+@media (max-width:900px){
+  .review-band{padding:56px 0}
+  .rb-grid{grid-template-columns:1fr;gap:36px}
+  .rb-proof{border-left:0;border-top:1px solid rgba(255,255,255,.45);padding:28px 0 0}
+  .rb-houzz{flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 14px}
+  .rb-houzz img{width:120px;margin:0}
+  .rb-big{font-size:44px}
+  .rb-note{width:100%}
+}
+.lede:has(+ .review-band){padding-bottom:56px}
+.lede:has(+ .review-band) .divider{display:none}
+.lede:has(+ .review-band) .sub{margin-bottom:0}

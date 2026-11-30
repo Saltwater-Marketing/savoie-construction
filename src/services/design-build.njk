@@ -20,7 +20,9 @@ lede:
 {%- set row = { eyebrow: "Portfolio", h2: "Rooms we've designed and built", link: "/gallery/#living", linkLabel: "See every living space", photos: liv.slice(0, 5) } -%}
 {% include "page-hero.njk" %}
 
-<section class="section promise tight-top" id="how">
+{% include "quote.njk" %}
+
+<section class="section promise" id="how">
   <div class="wrap split">
     <div class="split-text">
       <p class="eyebrow">How design and build works</p>
@@ -35,8 +37,6 @@ lede:
     <div class="frame">{% img liv[5].src, liv[5].alt, { widths: [600, 900, 1400], sizes: "(max-width: 900px) 100vw, 640px" } %}</div>
   </div>
 </section>
-
-{% include "quote.njk" %}
 
 {% include "photo-row.njk" %}
 
