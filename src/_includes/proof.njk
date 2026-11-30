@@ -1,0 +1,8 @@
+{%- from "icons.njk" import stars -%}
+<section class="proof" aria-label="Recognition on Houzz">
+  <div class="wrap proof-row">
+    <a class="hz-logo" href="{{ site.houzz.url }}" target="_blank" rel="noopener"><img src="/img/houzz-logo-white.png" alt="Houzz" width="400" height="91" loading="lazy"></a>
+    <div class="proof-item"><strong>Best of Houzz winner</strong><span>For both design and service</span></div>
+    <a class="rating" href="{{ site.houzz.url }}" target="_blank" rel="noopener"><span class="big">{{ site.houzz.rating }}</span><span><span class="stars big-stars">{{ stars(5) }}</span><span class="rcount">From {{ site.houzz.count }} Houzz reviews</span></span></a>
+  </div>
+</section>

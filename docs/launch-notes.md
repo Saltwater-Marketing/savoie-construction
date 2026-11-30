@@ -46,18 +46,39 @@ The site code holds only GTM-N8M9BH, loaded on first interaction or 4 seconds af
 - **Delete:** Microsoft Clarity (was hard-coded on the old site).
 - Visit counts can dip slightly with the delayed loader; tell whoever reads the reports.
 
-## SEO content list (carried-over pages)
+## SEO review (Nov 30, 2026)
 
-Search Console was not available during the build, so clicks and appearances are unknown. Check before launch.
+### Old WordPress site: what exists and where it goes
 
-| Old page | Decision | Search Console |
+Inventory from WordPress itself (wp-json), the old sitemaps and a Google site search. Every address below 301s on the new site (`netlify.toml`), checked on the Netlify preview.
+
+| Old address | New address | Why |
 |---|---|---|
-| /construction-services/chinese-sheetrock-drywall/ | Redirect to Renovations (Site Plan) | check clicks |
-| /construction-services/general-contractor-svcs/ | Redirect to Services (Site Plan) | check clicks |
-| /blog/ and /welcome-to-our-new-website/ | Redirect to Home (one post, no content) | check clicks |
-| /sitemap/ | Redirect to Home | n/a |
-| All service pages, About, Testimonials, Contact | Kept at the same address, rewritten | check clicks |
-| /gallery/ | Kept at the same address, rebuilt from new photos (old page infected) | check clicks |
+| /, /construction-services/ and the five service pages, /gallery/, /about-us/, /testimonials/, /contact-us/ | Same address | Kept (the old site's indexed pages) |
+| /construction-services/chinese-sheetrock-drywall/ | /construction-services/renovations-repairs/ | Merged (Site Plan) |
+| /construction-services/general-contractor-svcs/ | /construction-services/ | Merged (Site Plan) |
+| /blog/, /welcome-to-our-new-website/ (the only post), /feed/, /category/, /tag/, /author/ | / | No blog on the new site |
+| /thank-you-home/, /thank-you-interior/ | / | Old form thank-you pages, indexable on WordPress |
+| /sitemap/, /sitemap.html, /page-sitemap.html, /post-sitemap.html, /sitemap-misc.html, /sitemap.rss, /sitemap_index.xml, /wp-sitemap.xml | /sitemap.xml or / | Old plugin sitemaps |
+| 208 media attachment pages (/m1-2/, /gallery-2/, /about-us/tn1_savoie_34/ and so on) | /gallery/ (or /about-us/ for the 4 under it) | Thin one-photo pages WordPress creates for every upload |
+| /wp-content/*, /wp-admin/*, /wp-login.php, /readme.html | /gallery/ or / | WordPress system paths |
+
+### Cleanup the old site needs (for Andre's ticket)
+
+1. **/gallery/ is hacked.** It serves an Indonesian gambling spam page to every visitor and to Google: title "Macanasia88 | Terbukti Link Login Alternatif Situs Starlight Wins Thailand Aman Terjamin", a spam meta description, and an AMP link to `starlightwins-macan.pages.dev`. The WordPress page itself is clean, so the hack lives in the server files (theme, plugin or .htaccess), not the page content. Other pages checked as visitors and as Googlebot showed no spam.
+2. **After launch, in Search Console:** inspect /gallery/ and request indexing so Google replaces the spam with the new Portfolio page; check Security Issues and Manual Actions; check Pages for any spam URLs Google found (hacks like this often create more); remove the old sitemaps and submit /sitemap.xml.
+3. **Until DNS moves**, the spam stays live on the old host. Moving DNS to Netlify is the fastest real fix. Don't restore anything from the old server's files.
+4. The old footer links every page to `mywsiconsultant.com` (WSI, the old developer). Gone on the new site.
+5. The old site loads Microsoft Clarity, a hard-coded GA4 tag, Bing (`bat.bing.com`) and Cloudflare Insights. Only GTM is on the new site; add GA4 and Bing UET inside GTM if the client still uses them.
+6. An old Houzz profile URL (`houzz.com/pro/patsavoieconstruction/...`) appears on the old site; the new site uses the current Houzz profile.
+
+### New site findings
+
+- Titles, meta descriptions (140 to 155 characters), one H1 per page, heading order, canonicals, alt text, structured data (GeneralContractor on Home, BreadcrumbList on service pages) and the XML sitemap all pass `npm run check` and a schema parse.
+- Service pages now link to each other ("Other ways we can help") as well as through the menu and footer.
+- **Thin service pages.** New service pages run 135 to 333 words; the old ones ran about 420 to 540. That is deliberate (no filler), but it is the main ranking risk for the service pages. Ross's real FAQs (four to six per page) are the fix and the top content task after launch. Commercial (135 words, no photos) is the weakest; decide whether it stays a page.
+- Home H1 changed from "on the Northshore" to "in Metro New Orleans" (Andre, Nov 30). The old site's title led with "Slidell's Best Custom Home Builder"; the new title is "Custom Home Builder in Slidell, LA".
+- Search Console access is still needed to confirm clicks before launch and to watch 404s for two weeks after.
 
 ## Checks run before sharing
 

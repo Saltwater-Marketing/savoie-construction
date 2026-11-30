@@ -1,0 +1,14 @@
+<section class="section more-svc">
+  <div class="wrap">
+    <div class="head-c">
+      <p class="eyebrow">More from Savoie</p>
+      <h2>Other ways we can help</h2>
+    </div>
+    <ul class="jumps">
+      {%- for c in site.nav[0].children %}{% if c.href != page.url %}
+      <li><a href="{{ c.href }}">{{ c.label }}</a></li>
+      {%- endif %}{% endfor %}
+      <li><a href="/construction-services/">All services</a></li>
+    </ul>
+  </div>
+</section>

@@ -91,6 +91,870 @@
   to = "/sitemap.xml"
   status = 301
 
+# ---- Old thank-you pages and HTML sitemaps ----
+[[redirects]]
+  from = "/thank-you-home/"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/thank-you-interior/"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/page-sitemap.html"
+  to = "/sitemap.xml"
+  status = 301
+[[redirects]]
+  from = "/post-sitemap.html"
+  to = "/sitemap.xml"
+  status = 301
+[[redirects]]
+  from = "/sitemap-misc.html"
+  to = "/sitemap.xml"
+  status = 301
+[[redirects]]
+  from = "/default-sitemap.xsl"
+  to = "/sitemap.xml"
+  status = 301
+[[redirects]]
+  from = "/readme.html"
+  to = "/"
+  status = 301
+
+# ---- WordPress media attachment pages (208, from wp-json/wp/v2/media) ----
+[[redirects]]
+  from = "/001_1600x1067_mls-10/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/001_1600x1067_mls-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/001_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/001_1600x1067_mls-6/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/001_1600x1067_mls-9/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/002_1600x1067_mls-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/002_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/002_1600x1067_mls-7/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/003_1600x1067_mls-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/003_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/003_1600x1067_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/004_1600x1067_mls-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/004_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/004_1600x1067_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/005_1600x1067_mls-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/005_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/005_1600x1067_mls-7/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/006_1600x1067_mls-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/006_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/006_1600x1067_mls-6/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/006_1600x1067_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/007_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/007_1600x1067_mls-6/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/008_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/008_1600x1067_mls-6/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/008_1600x1067_mls-7/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/009_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/009_1600x1067_mls-7/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/010_1600x1067_mls-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/010_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/010_1600x1067_mls-6-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/010_1600x1067_mls-6/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/012_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/012_original_print/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/013_1600x1067_mls-3-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/013_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/013_1600x1067_mls-5/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/014_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/014_1600x1067_mls-4/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/015_1600x1067_mls-3-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/015_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/016_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/018_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/020_1600x1067_mls-4/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/022_1600x1067_mls-1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/023_1600x1067_mls-1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/201_1600x1067_mls-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/201_1600x1067_mls-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/202_1600x1067_mls-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/288-cape-breton-front/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_001_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_002_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_003_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_004_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_005_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_006_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_007_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_008_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_009_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_010_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_011_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_012_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_013_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_014_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_015_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_016_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_017_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_018_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_019_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/800x533_020_mls/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/about-us/savoie-cnstrctn-0026cisrba/"
+  to = "/about-us/"
+  status = 301
+[[redirects]]
+  from = "/about-us/tn1_savoie_34/"
+  to = "/about-us/"
+  status = 301
+[[redirects]]
+  from = "/about-us/tn_savoie-cnstrctn-0026cisrba/"
+  to = "/about-us/"
+  status = 301
+[[redirects]]
+  from = "/about-us/tn_savoie_34/"
+  to = "/about-us/"
+  status = 301
+[[redirects]]
+  from = "/b1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/b2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/b3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/brumefield-5/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/brumfield-1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/brumfield-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/brumfield-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/brumfield-4/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/brumfield-6/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cape-breton-1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cape-breton-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cape-breton-living/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-11/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-12-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-12/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-13/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-15-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-15/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-16/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/cwv-4/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/e1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/e2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/e3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/e4/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/ertel-breakfast/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/ertel-dining/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/ertel-kitchen/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/ertel-laundry/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/ertel-living-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/ertel-living-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/ertel-living/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/ertel-master/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/gallery-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/gallery-img1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/gallery-img2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/gallery-img3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/gallery-img4/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/kee-1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/kee-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/kee-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/kee-4/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/kee-5/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/landry-028/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/landry-0281/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/m1-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/m1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/m2-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/m2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/marshall-bonus/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/marshall-dining/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/marshall-foyer-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/marshall-foyer/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/marshall-living-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/marshall-living-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/marshall-living/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/marshall-master/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/marshall-up-bedroom/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/renovations/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/s1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/s2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/s3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/s4/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/s5/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/sather-1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/sather-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/savoie-cnstrctn-0356-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/savoie-cnstrctn-0356/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/slide1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/slide2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/slide3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/slide4/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_bath-1-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_bath-1/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_bath-2-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_bath-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_bath-3-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_bath-3/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_exterior-100/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_exterior-200/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_exterior-300/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_exterior-400/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_exterior-500/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_exterior-600/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-100-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-100/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-1000/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-1100/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-1300/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-1400/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-1500/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-200-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-200/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-300-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-300/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-350-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-350/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-400-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-400/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-500/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-600/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-700/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-800/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_interior-900/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-100-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-100/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-1000/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-1100/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-1200/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-1250/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-1300/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-1400/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-200-2/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-200/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-2000/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-2100/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-2200/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-2400/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-2450/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-2500/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-2600/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-2700/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-2800/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-300/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-3100/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-400/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-500/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-600/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-650/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-700/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-800/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_kitchen-850/"
+  to = "/gallery/"
+  status = 301
+[[redirects]]
+  from = "/tn_outdoors-100/"
+  to = "/gallery/"
+  status = 301
+
 [[headers]]
   for = "/assets/*"
   [headers.values]

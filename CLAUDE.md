@@ -8,6 +8,8 @@ Before any work in this repo, load the swm-website-page-standards and swm-site-l
 - Look: white base, copper #A85A2A (logo lantern), deep bronze #2E241E text, copper hairline #EFE4DC. No tints, no mint, no navy, no black blocks. Headlines Cormorant Garamond 600; labels, buttons, nav Jost 500; body Source Sans 3. Real logos only, no clip-art icons. Positive, emotional copy (StoryBrand, upscale buyer); real homeowner quotes from Houzz, word for word.
 - Action label "Schedule a Consultation" → /contact-us/ form (Netlify Forms to ross@savoieconstruction.com). Phone (985) 643-9546.
 - Service area: Slidell is the home base; otherwise say "metro New Orleans" (Andre, Nov 30). Not "the Northshore" as the service area.
+- Voice: the company and its team ("we", "our team"), not Ross personally. Ross is named as the second generation owner and in the family story (Andre, Nov 30).
+- License number: footer only, never a selling point in page sections.
 - Team on site: Ross Savoie (2nd generation owner), Carol [last name] (office manager), Amanda Savoie (realtor, sales and marketing). No other names. "Since 1975", never year counts.
 - Keep existing URLs; redirects per the Site Plan (check Search Console first). Old WordPress gallery page is infected; don't copy anything from it.
 - Photos: Drive "Savoie Construction" folder (Cutter Cove duplicates Munster). Never show homeowner/folder names.

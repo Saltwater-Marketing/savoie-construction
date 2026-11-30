@@ -2,7 +2,7 @@
 layout: base.njk
 permalink: /
 title: "Custom Home Builder in Slidell, LA | Savoie Construction"
-description: "Custom homes and renovations across metro New Orleans, built by second-generation builder Ross Savoie from Slidell. A trusted name since 1975."
+description: "Custom homes and renovations across metro New Orleans from Savoie Construction, a second-generation family builder in Slidell. A trusted name since 1975."
 hero:
   src: approved-home/img/hero.webp
 closing:
@@ -59,7 +59,7 @@ schema:
       <div class="split-text">
         <p class="eyebrow">The Savoie experience</p>
         <h2>The home you've pictured, built with the care you'd give it yourself</h2>
-        <p class="lead">For two generations, families across metro New Orleans have trusted Savoie Construction with the homes they've imagined for years. Ross Savoie leads every one himself, from the first plan to the final walkthrough.</p>
+        <p class="lead">For two generations, families across metro New Orleans have trusted Savoie Construction with the homes they've imagined for years. Our team sees every one through, from the first plan to the final walkthrough.</p>
         <ul class="needs">
           <li><h3>Every detail, done your way</h3><p class="rq">&ldquo;Ross is as particular about details as we are.&rdquo;</p><p class="rw">Melissa Benson</p></li>
           <li><h3>Moved in on your timeline</h3><p class="rq">&ldquo;I gave [Ross] a pretty strict deadline for completion and he beat it by a couple weeks.&rdquo;</p><p class="rw">Jonathan Hardy</p></li>
@@ -70,13 +70,7 @@ schema:
     </div>
   </section>
 
-  <section class="proof" aria-label="Recognition on Houzz">
-    <div class="wrap proof-row">
-      <a class="hz-logo" href="{{ site.houzz.url }}" target="_blank" rel="noopener"><img src="/img/houzz-logo-white.png" alt="Houzz" width="400" height="91" loading="lazy"></a>
-      <div class="proof-item"><strong>Best of Houzz winner</strong><span>For both design and service</span></div>
-      <a class="rating" href="{{ site.houzz.url }}" target="_blank" rel="noopener"><span class="big">{{ site.houzz.rating }}</span><span><span class="stars big-stars">{{ stars(5) }}</span><span class="rcount">From {{ site.houzz.count }} Houzz reviews</span></span></a>
-    </div>
-  </section>
+{% include "proof.njk" %}
 
   <section class="section work" id="work">
     <div class="wrap work-head">
@@ -102,7 +96,7 @@ schema:
           <p class="eyebrow">Featured home</p>
           <h2><span class="placeholder">[Featured home name or location]</span></h2>
         </div>
-        <p class="feat-intro"><span class="placeholder">[Two or three sentences about this home: what the owners wanted, what made it special to build, and one detail Ross is proud of. To be written by the SWM Team.]</span></p>
+        <p class="feat-intro"><span class="placeholder">[Two or three sentences about this home: what the owners wanted, what made it special to build, and one detail we're proud of. To be written by the SWM Team.]</span></p>
       </div>
       <div class="feat-grid">
         <figure class="f1">{% img "approved-home/img/f_ext.webp", "White custom home and guest house with a covered outdoor living area", { widths: [600, 1000, 1600], sizes: "(max-width: 900px) 100vw, 66vw" } %}</figure>
@@ -136,7 +130,7 @@ schema:
         <h2>Two generations, one standard</h2>
         <p>Alvin Savoie started Savoie Construction in Slidell in 1975 and built homes, and a name people trusted, across metro New Orleans until his passing in 2005.</p>
         <p>His son Ross joined the company part-time right out of high school and spent years learning the trade under his father. In 2005, Ross took over.</p>
-        <p>Today Ross leads every Savoie project, with Carol {% if site.team.carolLastName %}{{ site.team.carolLastName }}{% else %}<span class="placeholder">[LAST NAME]</span>{% endif %} managing the office and Amanda Savoie handling sales, marketing and real estate.</p>
+        <p>Today Ross leads the company as its second-generation owner, with Carol {% if site.team.carolLastName %}{{ site.team.carolLastName }}{% else %}<span class="placeholder">[LAST NAME]</span>{% endif %} managing the office and Amanda Savoie handling sales, marketing and real estate.</p>
         <a class="textlink" href="/about-us/">Read our story</a>
       </div>
       <div class="frame portrait"><div class="portrait-slot"><span>[Photo of Ross Savoie]</span></div></div>
