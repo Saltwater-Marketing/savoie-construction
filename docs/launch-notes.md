@@ -122,3 +122,9 @@ Not set today, optional later: DKIM for Microsoft 365 (CNAMEs `selector1._domain
 
 A public scan can only find names it guesses. Before switching, export the zone from the PeoplesHost cPanel (Zone Editor) to confirm nothing else is there.
 - Placeholders are launch-safe: the Featured home section stays hidden until `featuredHome.title` and `featuredHome.intro` are filled in `src/_data/site.json`; Carol shows as "Carol" until `team.carolLastName` is set.
+
+## After launch (Nov 30, 2026)
+
+1. **Portfolio menu photos.** The Portfolio dropdown (`src/_includes/nav.njk`, the `cats` list on line 6) still shows the five tile photos Ross didn't like: the blue raised house, the wood-and-green kitchen, the blue shower, the empty bedroom and the boat dock. Swap them to the same photos now on the home page Our work tiles (`src/index.njk`): white brick two-story, white kitchen with steel-framed windows, freestanding tub bath, marble-fireplace living room, covered patio with seating. The phone menu uses the same list.
+2. **Portfolio page (/gallery/) photos.** Apply Ross's taste here too: the banner is the navy tile bath (`src/gallery.njk` hero), and each section opens with the photos he passed on. Lead each section with the strongest bright, white and cream shots (the home page picks), move the blue house, wood kitchens, dark baths, empty bedrooms and the boat dock lower, and pick a brighter banner.
+3. **Featured home: the Thompson project.** The team will send the details. Write the title and two or three sentences for `featuredHome` in `src/_data/site.json`, and swap the section's five photos (`src/index.njk`, Featured home) for photos of that home. Use the street or area, never the homeowner name, on the site and in file names.
