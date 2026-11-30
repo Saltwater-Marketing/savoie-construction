@@ -120,6 +120,8 @@ Leave behind (old host leftovers, nothing uses them after the move): `webmail`, 
 
 Not set today, optional later: DKIM for Microsoft 365 (CNAMEs `selector1._domainkey` and `selector2._domainkey`, values from the Microsoft 365 Defender portal) and a DMARC record. These help mail land in inboxes; not needed for the move.
 
+**Rechecked Nov 30, 2026 (later):** DNS is not on Cloudflare. The registry (GoDaddy) lists ns1/ns2.hlthink1.peopleshostvps.com, the same PeoplesHost server (144.208.108.29) as the nameservers the zone reports; the site answers from Apache on PeoplesHost with no Cloudflare in front. The "Cloudflare" seen on the old site is only the Cloudflare Insights analytics script, not DNS. Email confirmed Microsoft 365 (MX, autodiscover and both MS= records unchanged). No DKIM or DMARC yet. If the team decides to put DNS on Cloudflare instead of GoDaddy, add the same records there, every one set to DNS only (grey cloud), then switch the nameservers at GoDaddy.
+
 A public scan can only find names it guesses. Before switching, export the zone from the PeoplesHost cPanel (Zone Editor) to confirm nothing else is there.
 - Placeholders are launch-safe: the Featured home section stays hidden until `featuredHome.title` and `featuredHome.intro` are filled in `src/_data/site.json`; Carol shows as "Carol" until `team.carolLastName` is set.
 
