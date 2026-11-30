@@ -132,3 +132,7 @@ A public scan can only find names it guesses. Before switching, export the zone 
 3. ~~Featured project~~: done Nov 30. "Luxury Goes to the Country" is the home page Featured project and the first blog post (/blog/luxury-goes-to-the-country/). Internal only: this is the Thompson job folder in Drive; never name the homeowners on the site. Five photos from that folder that weren't in the portfolio are in `src/images/blog/`.
 4. **FAQ page (/faq/), added Nov 30 as a starter.** Every answer comes from facts already on the site. Ross to confirm the answers and add real questions he hears; questions live in `src/_data/faq.json` (the page and its FAQPage schema build from that file).
 5. **Ideas for the featured project post, from Ross:** a sentence or two in the owners' words (a Houzz review if they left one), anything special he'd point out (a detail that was hard to build, a material they chose), the size of the home or the number of bedrooms, and how long the build took.
+
+## Launched Nov 30, 2026
+
+DNS moved from PeoplesHost to GoDaddy (ns53/ns54.domaincontrol.com) with the records above; savoieconstruction.com added in Netlify as primary; the Let's Encrypt certificate went live within about 15 minutes. Checked on the live domain: https works, www and http 301 to https://savoieconstruction.com/, old URLs redirect, noindex is gone, Google Search Console verification tag on every page (`googleSiteVerification` in `src/_data/site.json`). Keep PeoplesHost until about Dec 14 (two weeks), then cancel after a full backup.
