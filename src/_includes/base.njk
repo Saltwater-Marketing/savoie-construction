@@ -6,6 +6,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.classList.add("js")</script>
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
 {%- if not indexable %}
@@ -55,35 +56,11 @@
 <header class="site">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Savoie Construction home"><img src="/img/savoie-construction-logo.webp" alt="Savoie Construction, Quality Custom Homes, Est. 1975" width="224" height="112"></a>
-    <nav class="main" aria-label="Main">
-      {%- for item in site.nav %}
-      {%- set current = (page.url == item.href) or (item.children and page.url.startsWith(item.href)) %}
-      {%- if item.children %}
-      <div class="has-sub">
-        <a href="{{ item.href }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
-        <div class="sub">
-          {%- for c in item.children %}
-          <a href="{{ c.href }}"{% if page.url == c.href %} aria-current="page"{% endif %}>{{ c.label }}</a>
-          {%- endfor %}
-        </div>
-      </div>
-      {%- else %}
-      <a href="{{ item.href }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
-      {%- endif %}
-      {%- endfor %}
-    </nav>
+    {% include "nav.njk" %}
     <a class="btn hdr-book" href="{{ site.cta.href }}">{{ site.cta.label }}</a>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
   </div>
-  <nav class="mobile-nav" id="mnav" aria-label="Mobile">
-    {%- for item in site.nav %}
-    <a href="{{ item.href }}">{{ item.label }}</a>
-    {%- for c in item.children %}
-    <a class="sub-link" href="{{ c.href }}">{{ c.label }}</a>
-    {%- endfor %}
-    {%- endfor %}
-    <a href="{{ site.phoneHref }}">Call {{ site.phone }}</a>
-  </nav>
+  {% include "mobile-nav.njk" %}
 </header>
 
 <main id="top">
@@ -123,7 +100,24 @@
 (function(){
   var b=document.querySelector('.menu-btn'),n=document.getElementById('mnav');
   b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');});
-  n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');});});
+  n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');});});
+  n.querySelectorAll('.m-toggle').forEach(function(t){t.addEventListener('click',function(){var s=document.getElementById(t.getAttribute('aria-controls')),o=t.getAttribute('aria-expanded')!=='true';t.setAttribute('aria-expanded',o?'true':'false');s.hidden=!o;});});
+  // Desktop flyouts: hover with a short close delay, keyboard focus, tap to open on touch screens, Escape to close
+  var items=[].slice.call(document.querySelectorAll('nav.main .has-mega')),loaded=false,quiet=false,touch=window.matchMedia('(hover: none)').matches;
+  function load(){if(loaded)return;loaded=true;document.querySelectorAll('nav.main img[data-src]').forEach(function(i){i.src=i.getAttribute('data-src');});}
+  function set(it,o){it.classList.toggle('open',o);it.querySelector('.nav-link').setAttribute('aria-expanded',o?'true':'false');}
+  function closeAll(except){items.forEach(function(it){if(it!==except)set(it,false);});}
+  items.forEach(function(it){
+    var t;
+    it.addEventListener('mouseenter',function(){clearTimeout(t);load();closeAll(it);set(it,true);});
+    it.addEventListener('mouseleave',function(){t=setTimeout(function(){set(it,false);},160);});
+    it.addEventListener('focusin',function(){if(quiet)return;load();closeAll(it);set(it,true);});
+    it.addEventListener('focusout',function(e){if(!it.contains(e.relatedTarget))set(it,false);});
+    it.querySelector('.nav-link').addEventListener('click',function(e){if(touch&&!it.classList.contains('open')){e.preventDefault();load();closeAll(it);set(it,true);}});
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){var o=items.filter(function(it){return it.classList.contains('open');})[0];closeAll();if(o){quiet=true;o.querySelector('.nav-link').focus();quiet=false;}}});
+  document.addEventListener('click',function(e){if(!e.target.closest('nav.main'))closeAll();});
+  document.querySelector('nav.main').addEventListener('pointerenter',load,{once:true});
 })();
 </script>
 {%- if pageScript %}

@@ -1,0 +1,67 @@
+{%- from "icons.njk" import stars -%}
+{%- set chev = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>' -%}
+{%- set arrow = '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' -%}
+{%- set svc = site.nav[0].children -%}
+{%- set svcImgs = { "/construction-services/new-construction/": ["approved-home/img/newhomes.webp", "Your lot and your plans, from foundation to final finishes."], "/construction-services/renovations-repairs/": ["approved-home/img/reno.webp", "Kitchens, baths, additions and whole home remodels."], "/construction-services/design-build/": ["approved-home/img/legacy.webp", "House plans, site planning and construction under one roof."], "/construction-services/outdoor-spaces/": ["approved-home/img/p_pool.webp", "Pool houses, outdoor kitchens, porches and patios."] } -%}
+{%- set cats = [["exteriors", "Exteriors", "approved-home/img/p_exterior.webp"], ["kitchens", "Kitchens", "approved-home/img/p_kitchen.webp"], ["baths", "Baths", "approved-home/img/p_bath.webp"], ["living", "Living Spaces", "approved-home/img/p_living.webp"], ["outdoor", "Outdoor Living", "approved-home/img/p_boathouse.webp"]] -%}
+{%- set blank = "data:image/gif;base64,R0lGODlhAQABAAAAACw=" -%}
+<nav class="main" aria-label="Main">
+  <div class="nav-item has-mega">
+    <a class="nav-link" href="/construction-services/" aria-haspopup="true" aria-expanded="false"{% if page.url.startsWith("/construction-services/") %} aria-current="page"{% endif %}>Services{{ chev | safe }}</a>
+    <div class="mega">
+      <div class="wrap mega-inner">
+        <div class="mega-intro">
+          <p class="eyebrow">What we build</p>
+          <p class="mega-title">Custom homes and renovations across metro New Orleans</p>
+          <a class="textlink" href="/construction-services/">All services</a>
+        </div>
+        <div class="mega-cards four">
+          {%- for c in svc %}{% if svcImgs[c.href] %}
+          <a class="mega-card" href="{{ c.href }}"><span class="mc-img"><img data-src="{% imgUrl svcImgs[c.href][0], 480, "webp" %}" src="{{ blank }}" alt="" width="480" height="320"></span><span class="mc-label">{{ c.label }}{{ arrow | safe }}</span><span class="mc-sub">{{ svcImgs[c.href][1] }}</span></a>
+          {%- endif %}{% endfor %}
+        </div>
+      </div>
+      <div class="wrap mega-foot">
+        <a href="/construction-services/commercial-construction/"><strong>Commercial construction</strong> Office buildings, shopping centers and apartment complexes{{ arrow | safe }}</a>
+        <a href="{{ site.cta.href }}">Not sure where to start? {{ site.cta.label }}{{ arrow | safe }}</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-item has-mega">
+    <a class="nav-link" href="/gallery/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/gallery/" %} aria-current="page"{% endif %}>Portfolio{{ chev | safe }}</a>
+    <div class="mega">
+      <div class="wrap mega-inner">
+        <div class="mega-intro">
+          <p class="eyebrow">Our work</p>
+          <p class="mega-title">Finished homes and renovations from across metro New Orleans</p>
+          <a class="textlink" href="/gallery/">See the full portfolio</a>
+        </div>
+        <div class="mega-cards five">
+          {%- for k in cats %}
+          <a class="mega-card" href="/gallery/#{{ k[0] }}"><span class="mc-img"><img data-src="{% imgUrl k[2], 480, "webp" %}" src="{{ blank }}" alt="" width="480" height="320"></span><span class="mc-label">{{ k[1] }}{{ arrow | safe }}</span><span class="mc-sub">{{ (portfolio | inCat(k[0], false)).length }} photos</span></a>
+          {%- endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="nav-item has-mega">
+    <a class="nav-link" href="/about-us/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/about-us/" or page.url == "/testimonials/" %} aria-current="page"{% endif %}>Our Story{{ chev | safe }}</a>
+    <div class="mega">
+      <div class="wrap mega-inner">
+        <div class="mega-intro">
+          <p class="eyebrow">Our family</p>
+          <p class="mega-title">A trusted name since 1975</p>
+          <a class="textlink" href="/about-us/">Read our story</a>
+        </div>
+        <div class="mega-cards three">
+          <a class="mega-card" href="/about-us/"><span class="mc-img"><img data-src="{% imgUrl "approved-home/img/closing.webp", 480, "webp" %}" src="{{ blank }}" alt="" width="480" height="320"></span><span class="mc-label">Two generations{{ arrow | safe }}</span><span class="mc-sub">From Alvin Savoie in 1975 to his son Ross today.</span></a>
+          <a class="mega-card" href="/about-us/#team"><span class="mc-img"><img data-src="{% imgUrl "approved-home/img/team_both.webp", 480, "webp" %}" src="{{ blank }}" alt="" width="480" height="320" style="object-position:50% 25%"></span><span class="mc-label">Meet the team{{ arrow | safe }}</span><span class="mc-sub">The people you'll work with in our Slidell office.</span></a>
+          <a class="mega-card" href="/testimonials/"><span class="mc-img mc-rating"><span class="mc-big">{{ site.houzz.rating }}</span><span class="stars">{{ stars(5) }}</span><span class="mc-note">{{ site.houzz.awardShort }}</span></span><span class="mc-label">Reviews{{ arrow | safe }}</span><span class="mc-sub">From {{ site.houzz.count }} homeowners on Houzz, word for word.</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="nav-item">
+    <a class="nav-link" href="/contact-us/"{% if page.url == "/contact-us/" %} aria-current="page"{% endif %}>Contact</a>
+  </div>
+</nav>

@@ -1,0 +1,22 @@
+{%- set chev = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>' -%}
+{%- set groups = [
+  { label: "Services", href: "/construction-services/", id: "m-svc", items: site.nav[0].children.concat([{ label: "All services", href: "/construction-services/" }]) },
+  { label: "Portfolio", href: "/gallery/", id: "m-port", items: [{ label: "Exteriors", href: "/gallery/#exteriors" }, { label: "Kitchens", href: "/gallery/#kitchens" }, { label: "Baths", href: "/gallery/#baths" }, { label: "Living Spaces", href: "/gallery/#living" }, { label: "Outdoor Living", href: "/gallery/#outdoor" }] },
+  { label: "Our Story", href: "/about-us/", id: "m-story", items: [{ label: "Two generations", href: "/about-us/" }, { label: "Meet the team", href: "/about-us/#team" }, { label: "Reviews", href: "/testimonials/" }] }
+] -%}
+<nav class="mobile-nav" id="mnav" aria-label="Mobile">
+  {%- for g in groups %}
+  <div class="m-row">
+    <a href="{{ g.href }}">{{ g.label }}</a>
+    <button class="m-toggle" type="button" aria-expanded="false" aria-controls="{{ g.id }}" aria-label="Show {{ g.label }} pages">{{ chev | safe }}</button>
+  </div>
+  <div class="m-sub" id="{{ g.id }}" hidden>
+    {%- for i in g.items %}<a href="{{ i.href }}">{{ i.label }}</a>{% endfor %}
+  </div>
+  {%- endfor %}
+  <div class="m-row"><a href="/contact-us/">Contact</a></div>
+  <div class="m-foot">
+    <a class="m-call" href="{{ site.phoneHref }}">Call {{ site.phone }}</a>
+    <p>{{ site.address.street }}, {{ site.address.city }} · {{ site.hours }}</p>
+  </div>
+</nav>
