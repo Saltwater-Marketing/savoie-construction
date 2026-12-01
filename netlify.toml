@@ -31,14 +31,11 @@
   to = "/"
   status = 301
 
-# Old blog (one post, "welcome to our new website") has no page on the new site
+# Old blog (one post, "welcome to our new website"): any old /blog/ address goes to the new blog.
+# Not forced, so the new blog pages and posts are served as they are.
 [[redirects]]
   from = "/blog/*"
-  to = "/"
-  status = 301
-[[redirects]]
-  from = "/blog"
-  to = "/"
+  to = "/blog/"
   status = 301
 [[redirects]]
   from = "/welcome-to-our-new-website/*"

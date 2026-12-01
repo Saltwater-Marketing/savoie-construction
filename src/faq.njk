@@ -1,0 +1,38 @@
+---
+layout: base.njk
+permalink: /faq/
+title: "Custom Home Building FAQ | Savoie Construction"
+description: "Answers about building a custom home or renovating with Savoie Construction: where we build, working from your plans, pricing, lots and what to expect."
+hero:
+  src: src/images/portfolio/living/open-living-room-slipcovered-sectional-round.jpg
+  alt: "Open living room with a slipcovered sectional, a round coffee table and an iron chandelier"
+  h1: "Questions About Building With Savoie"
+  jump: { label: "See the Answers", href: "#answers" }
+  pos: "--pos-y:55%;--pos-y-sm:55%"
+closing:
+  src: approved-home/img/closing.webp
+  alt: "Custom home set back under live oaks on a wide lawn"
+  h2: "Still have a question?"
+  p: "Call us or tell us about your project. We're glad to talk it through."
+---
+{% include "page-hero.njk" %}
+
+<section class="section faq-page" id="answers">
+  <div class="wrap faq-wrap">
+    {%- for g in faq %}
+    <div class="faq-group">
+      <h2>{{ g.group }}</h2>
+      {%- for i in g.items %}
+      <details class="faq-item">
+        <summary>{{ i.q }}</summary>
+        <p>{{ i.a }}</p>
+      </details>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+{% include "closing.njk" %}
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for g in faq %}{% set gl = loop.last %}{% for i in g.items %}{"@type":"Question","name":{{ i.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ i.a | json | safe }}}}{% if not (loop.last and gl) %},{% endif %}{% endfor %}{% endfor %}]}</script>

@@ -2,8 +2,8 @@
 {%- set chev = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>' -%}
 {%- set arrow = '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' -%}
 {%- set svc = site.nav[0].children -%}
-{%- set svcImgs = { "/construction-services/new-construction/": ["approved-home/img/newhomes.webp", "Your lot and your plans, from foundation to final finishes."], "/construction-services/renovations-repairs/": ["approved-home/img/reno.webp", "Kitchens, baths, additions and whole home remodels."], "/construction-services/design-build/": ["approved-home/img/legacy.webp", "House plans, site planning and construction under one roof."], "/construction-services/outdoor-spaces/": ["approved-home/img/p_pool.webp", "Pool houses, outdoor kitchens, porches and patios."] } -%}
-{%- set cats = [["exteriors", "Exteriors", "approved-home/img/p_exterior.webp"], ["kitchens", "Kitchens", "approved-home/img/p_kitchen.webp"], ["baths", "Baths", "approved-home/img/p_bath.webp"], ["living", "Living Spaces", "approved-home/img/p_living.webp"], ["outdoor", "Outdoor Living", "approved-home/img/p_boathouse.webp"]] -%}
+{%- set svcImgs = { "/construction-services/new-construction/": ["src/images/portfolio/exteriors/painted-white-brick-home-hipped-roof.jpg", "Your lot and your plans, from foundation to final finishes."], "/construction-services/renovations-repairs/": ["approved-home/img/reno.webp", "Kitchens, baths, additions and whole home remodels."], "/construction-services/design-build/": ["approved-home/img/legacy.webp", "House plans, site planning and construction under one roof."], "/construction-services/outdoor-spaces/": ["approved-home/img/p_pool.webp", "Pool houses, outdoor kitchens, porches and patios."] } -%}
+{%- set cats = [["exteriors", "Exteriors", "src/images/portfolio/exteriors/painted-white-brick-two-story-home.jpg"], ["kitchens", "Kitchens", "src/images/portfolio/kitchens/kitchen-island-built-ovens-opening-dining.jpg"], ["baths", "Baths", "src/images/portfolio/baths/primary-bath-freestanding-soaking-tub-wall.jpg"], ["living", "Living Spaces", "src/images/portfolio/living/living-room-marble-fireplace-surround-built.jpg"], ["outdoor", "Outdoor Living", "src/images/portfolio/outdoor/covered-patio-stained-wood-plank-ceiling.jpg"]] -%}
 {%- set blank = "data:image/gif;base64,R0lGODlhAQABAAAAACw=" -%}
 <nav class="main" aria-label="Main">
   <div class="nav-item has-mega">
@@ -28,12 +28,12 @@
     </div>
   </div>
   <div class="nav-item has-mega">
-    <a class="nav-link" href="/gallery/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/gallery/" %} aria-current="page"{% endif %}>Portfolio{{ chev | safe }}</a>
+    <a class="nav-link" href="/gallery/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/gallery/"%} aria-current="page"{% endif %}>Portfolio{{ chev | safe }}</a>
     <div class="mega">
       <div class="wrap mega-inner">
         <div class="mega-intro">
           <p class="eyebrow">Our work</p>
-          <p class="mega-title">Finished homes and renovations from across metro New Orleans</p>
+          <p class="mega-title">Finished homes and renovations from across metro New Orleans and South Mississippi</p>
           <a class="textlink" href="/gallery/">See the full portfolio</a>
         </div>
         <div class="mega-cards five">
@@ -45,7 +45,7 @@
     </div>
   </div>
   <div class="nav-item has-mega">
-    <a class="nav-link" href="/about-us/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/about-us/" or page.url == "/testimonials/" %} aria-current="page"{% endif %}>Our Story{{ chev | safe }}</a>
+    <a class="nav-link" href="/about-us/" aria-haspopup="true" aria-expanded="false"{% if page.url == "/about-us/" or page.url == "/testimonials/"%} aria-current="page"{% endif %}>Our Story{{ chev | safe }}</a>
     <div class="mega">
       <div class="wrap mega-inner">
         <div class="mega-intro">
@@ -59,6 +59,13 @@
           <a class="mega-card" href="/testimonials/"><span class="mc-img mc-rating"><span class="mc-big">{{ site.houzz.rating }}</span><span class="stars">{{ stars(5) }}</span><span class="mc-note">{{ site.houzz.awardShort }}</span></span><span class="mc-label">Reviews{{ arrow | safe }}</span><span class="mc-sub">From {{ site.houzz.count }} homeowners on Houzz, word for word.</span></a>
         </div>
       </div>
+    </div>
+  </div>
+  <div class="nav-item has-mega has-drop">
+    <a class="nav-link" href="/blog/" aria-haspopup="true" aria-expanded="false"{% if page.url.startsWith("/blog/") or page.url == "/faq/" %} aria-current="page"{% endif %}>More{{ chev | safe }}</a>
+    <div class="mega drop">
+      <a href="/blog/">Featured Projects{{ arrow | safe }}</a>
+      <a href="/faq/">FAQ{{ arrow | safe }}</a>
     </div>
   </div>
   <div class="nav-item">

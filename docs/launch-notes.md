@@ -9,9 +9,9 @@ Home, Services overview, Custom Homes, Renovations, Design/Build, Outdoor Living
 ## Open items (placeholders on the site until answered)
 
 1. ~~Office hours~~: done (Mon to Fri, 8:30 a.m. to 5 p.m., from Andre Nov 29).
-2. **Carol's last name:** `[LAST NAME]` on Home and Our Story. Set `team.carolLastName` in `src/_data/site.json`.
+2. ~~Carol's last name~~: done (D'Acourt, Nov 30).
 3. ~~Ross's photo~~: done (Nov 30), on Home and Our Story.
-4. **Featured home copy:** name or location plus two or three sentences (Home, Featured home section). To be written by the SWM Team.
+4. **Featured home copy:** hidden until filled. The team wants to feature the Thompson project (Nov 30); details and its photos to come. Use the street or area, never the homeowner name, on the site.
 5. **Service FAQs:** four to six real questions per service page from Ross. The FAQ sections are left out entirely until then (never invented); add them as an accordion with FAQPage schema.
 6. **High-res logo:** the current logo is a 224 by 112 PNG and looks soft on sharp screens. Ask for a vector or a large PNG (copper lantern, dark bronze type per the Site Plan).
 7. **Search Console access:** needed to confirm no traffic-earning page is lost before the redirects go live, and to check the home H1 against current search terms.
@@ -102,5 +102,37 @@ SEO reads 69 only because preview pages are noindex; it becomes 100 on the live 
   - TXT `@` → `v=spf1 +a +mx +ip4:144.208.108.29 +ip4:144.208.108.226 +include:spf.protection.outlook.com -all`
   - TXT `@` → `MS=ms67256491`
   - TXT `@` → `MS=ms60141949`
-- Website records today: A `@` → 144.208.108.226 (old host), `www` → same server.
+- Website records today: A `@` → 144.208.108.226 (old host), `www` → CNAME to `@`. Google indexes the non-www version (www and http 301 to https://savoieconstruction.com/), so non-www stays primary.
+
+### Full DNS scan (Nov 30, 2026, public lookups of about 100 common names)
+
+Carry over to GoDaddy:
+- MX `@` → `savoieconstruction-com.mail.protection.outlook.com`, priority 0
+- TXT `@` → `MS=ms67256491` and TXT `@` → `MS=ms60141949` (Microsoft 365 domain verification)
+- CNAME `autodiscover` → `autodiscover.outlook.com` (Outlook setup on phones and new computers; missing from the first list)
+- TXT `@` SPF, simplified: `v=spf1 include:spf.protection.outlook.com -all` (the old one also allowed the old server's IPs; they stop sending mail once the old host is gone. Netlify Forms emails come from Netlify, not from this domain.)
+
+New for Netlify (add savoieconstruction.com in Netlify Domain management first, as the primary domain):
+- A `@` → `75.2.60.5`
+- CNAME `www` → `savoie-construction.netlify.app`
+
+Leave behind (old host leftovers, nothing uses them after the move): `webmail`, `ftp`, `cpanel`, `whm`, `webdisk`, `cpcalendars`, `cpcontacts`, `autoconfig` (all A → 144.208.108.226); SRV `_autodiscover._tcp` → cpanelemaildiscovery.cpanel.net (can confuse Outlook if kept); SRV and TXT `_caldav._tcp` and `_carddav._tcp`; TXT `_acme-challenge` (old SSL); CNAMEs `mail`, `calendar`, `docs`, `sites` → ghs.google.com (old Google custom addresses; email is Microsoft 365, so they go nowhere today).
+
+Not set today, optional later: DKIM for Microsoft 365 (CNAMEs `selector1._domainkey` and `selector2._domainkey`, values from the Microsoft 365 Defender portal) and a DMARC record. These help mail land in inboxes; not needed for the move.
+
+**Rechecked Nov 30, 2026 (later):** DNS is not on Cloudflare. The registry (GoDaddy) lists ns1/ns2.hlthink1.peopleshostvps.com, the same PeoplesHost server (144.208.108.29) as the nameservers the zone reports; the site answers from Apache on PeoplesHost with no Cloudflare in front. The "Cloudflare" seen on the old site is only the Cloudflare Insights analytics script, not DNS. Email confirmed Microsoft 365 (MX, autodiscover and both MS= records unchanged). No DKIM or DMARC yet. If the team decides to put DNS on Cloudflare instead of GoDaddy, add the same records there, every one set to DNS only (grey cloud), then switch the nameservers at GoDaddy.
+
+A public scan can only find names it guesses. Before switching, export the zone from the PeoplesHost cPanel (Zone Editor) to confirm nothing else is there.
 - Placeholders are launch-safe: the Featured home section stays hidden until `featuredHome.title` and `featuredHome.intro` are filled in `src/_data/site.json`; Carol shows as "Carol" until `team.carolLastName` is set.
+
+## After launch (Nov 30, 2026)
+
+1. ~~Portfolio menu photos~~: done Nov 30 (desktop dropdown now uses the home page Our work photos).
+2. **Portfolio page (/gallery/) photos.** Apply Ross's taste here too: the banner is the navy tile bath (`src/gallery.njk` hero), and each section opens with the photos he passed on. Lead each section with the strongest bright, white and cream shots (the home page picks), move the blue house, wood kitchens, dark baths, empty bedrooms and the boat dock lower, and pick a brighter banner.
+3. ~~Featured project~~: done Nov 30. "Luxury Goes to the Country" is the home page Featured project and the first blog post (/blog/luxury-goes-to-the-country/). Internal only: this is the Thompson job folder in Drive; never name the homeowners on the site. Five photos from that folder that weren't in the portfolio are in `src/images/blog/`.
+4. **FAQ page (/faq/), added Nov 30 as a starter.** Every answer comes from facts already on the site. Ross to confirm the answers and add real questions he hears; questions live in `src/_data/faq.json` (the page and its FAQPage schema build from that file).
+5. **Ideas for the featured project post, from Ross:** a sentence or two in the owners' words (a Houzz review if they left one), anything special he'd point out (a detail that was hard to build, a material they chose), the size of the home or the number of bedrooms, and how long the build took.
+
+## Launched Nov 30, 2026
+
+DNS moved from PeoplesHost to GoDaddy (ns53/ns54.domaincontrol.com) with the records above; savoieconstruction.com added in Netlify as primary; the Let's Encrypt certificate went live within about 15 minutes. Checked on the live domain: https works, www and http 301 to https://savoieconstruction.com/, old URLs redirect, noindex is gone, Google Search Console verification tag on every page (`googleSiteVerification` in `src/_data/site.json`). Keep PeoplesHost until about Dec 14 (two weeks), then cancel after a full backup.

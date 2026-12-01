@@ -32,8 +32,9 @@
     "houzz": "https://www.houzz.com/professionals/home-builders/savoie-construction-pfvwus-pf~940103927"
   },
   "gtm": "GTM-N8M9BH",
+  "googleSiteVerification": "e7XoM-oqwSf44rZTWMONOiP3d7hEicF60a8Sn_UgTvw",
   "team": {
-    "carolLastName": ""
+    "carolLastName": "D'Acourt"
   },
   "nav": [
     {
@@ -79,10 +80,13 @@
     "Orleans Parish",
     "Jefferson Parish",
     "St. Tammany Parish",
-    "Washington Parish"
+    "Washington Parish",
+    "Hancock County, Mississippi",
+    "Pearl River County, Mississippi"
   ],
   "featuredHome": {
-    "title": "",
-    "intro": ""
+    "title": "Luxury Goes to the Country",
+    "intro": "A lake lot in Poplarville, Mississippi, and owners who wanted a home as special as the view. We built every main room to look out on the water, with custom finishes inside and an outdoor living space that steps right down toward the lake.",
+    "url": "/blog/luxury-goes-to-the-country/"
   }
 }

@@ -2,7 +2,8 @@
 {%- set groups = [
   { label: "Services", href: "/construction-services/", id: "m-svc", items: site.nav[0].children.concat([{ label: "All services", href: "/construction-services/" }]) },
   { label: "Portfolio", href: "/gallery/", id: "m-port", items: [{ label: "Exteriors", href: "/gallery/#exteriors" }, { label: "Kitchens", href: "/gallery/#kitchens" }, { label: "Baths", href: "/gallery/#baths" }, { label: "Living Spaces", href: "/gallery/#living" }, { label: "Outdoor Living", href: "/gallery/#outdoor" }] },
-  { label: "Our Story", href: "/about-us/", id: "m-story", items: [{ label: "Two generations", href: "/about-us/" }, { label: "Meet the team", href: "/about-us/#team" }, { label: "Reviews", href: "/testimonials/" }] }
+  { label: "Our Story", href: "/about-us/", id: "m-story", items: [{ label: "Two generations", href: "/about-us/" }, { label: "Meet the team", href: "/about-us/#team" }, { label: "Reviews", href: "/testimonials/" }] },
+  { label: "More", href: "/blog/", id: "m-more", items: [{ label: "Featured Projects", href: "/blog/" }, { label: "FAQ", href: "/faq/" }] }
 ] -%}
 <nav class="mobile-nav" id="mnav" aria-label="Mobile">
   {%- for g in groups %}

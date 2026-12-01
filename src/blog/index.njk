@@ -1,0 +1,30 @@
+---
+layout: base.njk
+permalink: /blog/
+title: "Featured Projects | Savoie Construction"
+description: "Stories from Savoie Construction custom homes and renovations across metro New Orleans and South Mississippi, starting with our featured lake home."
+feed: /blog/rss.xml
+hero:
+  src: src/images/blog/oak-canopy-lawn-lakeshore.jpg
+  alt: "Lawn under a wide oak canopy beside a lake"
+  h1: "Featured Projects"
+  jump: { label: "See the Projects", href: "#posts" }
+  pos: "--pos-y:50%;--pos-y-sm:50%"
+---
+{% include "page-hero.njk" %}
+
+<section class="section" id="posts">
+  <div class="wrap post-list">
+    {%- for p in collections.posts | reverse %}
+    <a class="post-card" href="{{ p.url }}">
+      <span class="pc-img">{% img p.data.image, p.data.imageAlt, { widths: [600, 900, 1200], sizes: "(max-width: 900px) 100vw, 560px" } %}</span>
+      <span class="pc-text">
+        <span class="eyebrow">{{ p.data.dateLabel }}</span>
+        <span class="pc-title">{{ p.data.postTitle }}</span>
+        <span class="pc-ex">{{ p.data.excerpt }}</span>
+        <span class="textlink">Read the story</span>
+      </span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
