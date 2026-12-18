@@ -38,3 +38,4 @@
 | Nov 30, 2026 | We missed an FAQ page; do a starter Ross can add to | New /faq/ with 12 questions in three groups, answers only from facts already on the site, FAQPage schema, linked from the Our Story menu, phone menu and footer | rule gap |
 | Nov 30, 2026 | Blog images far too big, wider than the post | Post photos now match the text column width (780px); paired photos sit two across within it | missed rule |
 | Nov 30, 2026 | Put the blog and FAQ under a "More" menu item with simple dropdowns | New "More" item (between Our Story and Contact) with a plain two-link dropdown: Featured Projects (/blog/) and FAQ; same group in the phone menu; links removed from the Portfolio and Our Story dropdowns; blog page renamed Featured Projects (title, banner, footer, feed) | rule gap |
+| Dec 18, 2026 | Carol's last name is D'Arcourt, not D'Acourt | Corrected in site.json (Home and Our Story), the Our Story photo alt text, the FAQ answer and CLAUDE.md | missed rule |

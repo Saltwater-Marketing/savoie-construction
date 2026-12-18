@@ -9,7 +9,7 @@ Home, Services overview, Custom Homes, Renovations, Design/Build, Outdoor Living
 ## Open items (placeholders on the site until answered)
 
 1. ~~Office hours~~: done (Mon to Fri, 8:30 a.m. to 5 p.m., from Andre Nov 29).
-2. ~~Carol's last name~~: done (D'Acourt, Nov 30).
+2. ~~Carol's last name~~: done (D'Arcourt, corrected Dec 18; Nov 30 spelling D'Acourt was wrong).
 3. ~~Ross's photo~~: done (Nov 30), on Home and Our Story.
 4. **Featured home copy:** hidden until filled. The team wants to feature the Thompson project (Nov 30); details and its photos to come. Use the street or area, never the homeowner name, on the site.
 5. **Service FAQs:** four to six real questions per service page from Ross. The FAQ sections are left out entirely until then (never invented); add them as an accordion with FAQPage schema.
