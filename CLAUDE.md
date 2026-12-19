@@ -10,7 +10,7 @@ Before any work in this repo, load the swm-website-page-standards and swm-site-l
 - Service area: say "metro New Orleans" (Orleans, Jefferson, St. Tammany and Washington parishes) plus South Mississippi (Hancock and Pearl River counties, up to Poplarville): within about an hour of the office (Nov 30, after Ross's call). No "home base" wording and no town list; Slidell only as the office address. Map: `python3 scripts/build-area-map.py <census data folder>` rebuilds the SVG in src/_includes/areas.njk.
 - Voice: the company and its team ("we", "our team"), not Ross personally. Ross is named as the second generation owner and in the family story (Andre, Nov 30).
 - License number: footer only, never a selling point in page sections.
-- Team on site: Ross Savoie (2nd generation owner), Carol D'Arcourt (office manager), Jennifer Tedesco-Savoie (office admin, added Dec 1), Amanda Savoie (realtor, sales and marketing). No other names. "Since 1975", never year counts.
+- Team on site, always in this order (Dec 19): Ross Savoie (2nd generation owner), Amanda Savoie (realtor, sales and marketing), Carol D'Arcourt (office manager), Jennifer Tedesco-Savoie (office admin, added Dec 1). No other names. "Since 1975", never year counts.
 - Keep existing URLs; redirects per the Site Plan (check Search Console first). Old WordPress gallery page is infected; don't copy anything from it.
 - Photos: Drive "Savoie Construction" folder (Cutter Cove duplicates Munster). Never show homeowner/folder names.
 - Log every correction in docs/feedback-log.md. Run the SWM site check and page-standards self-review before sharing any preview.
